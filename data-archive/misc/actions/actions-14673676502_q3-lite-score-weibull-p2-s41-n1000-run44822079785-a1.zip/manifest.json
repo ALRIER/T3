@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "353b89fd8ec136cf538a9bf50247809b",
+  "parts": [
+    {
+      "bytes": 9036,
+      "name": "part-00001.bin",
+      "sha256": "a38a1ec6c5cf9ab0ad27935d6ab94947f1f415759549461e28ae1f32fb1bfc0b"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "a38a1ec6c5cf9ab0ad27935d6ab94947f1f415759549461e28ae1f32fb1bfc0b",
+  "size_bytes": 9036,
+  "source": {
+    "artifact_id": 14673676502,
+    "created_at": "2026-11-20T21:58:25Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14673676502",
+    "name": "q3-lite-score-weibull-p2-s41-n1000-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 9036,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14673676502/zip"
+  },
+  "storage": "git-native"
+}

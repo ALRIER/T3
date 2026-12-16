@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "ac415b971eeb5f5402ec3017f491a013",
+  "parts": [
+    {
+      "bytes": 3764580,
+      "name": "part-00001.bin",
+      "sha256": "1d1b1b1b6ae66ce4524422665276ed059b402bdfd26cbb691f58b4e0f7337f18"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "1d1b1b1b6ae66ce4524422665276ed059b402bdfd26cbb691f58b4e0f7337f18",
+  "size_bytes": 3764580,
+  "source": {
+    "artifact_id": 14673783385,
+    "created_at": "2026-11-20T22:08:39Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14673783385",
+    "name": "q3-lite-mc-exgaussian-p14-s42-n200-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 3764580,
+    "source": "actions",
+    "stage": "montecarlo",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14673783385/zip"
+  },
+  "storage": "git-native"
+}
