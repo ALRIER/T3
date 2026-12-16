@@ -1,0 +1,83 @@
+{
+  "code_archive": "code_execution_verified_updated.zip",
+  "archive_crc": "pass",
+  "manifest_files": 761,
+  "manifest_mismatches": 0,
+  "python_ast_parse": {
+    "passed": 14,
+    "failed": 0
+  },
+  "r_files": 630,
+  "loader_snapshots": [
+    {
+      "path": "01_MonteCarlo/production",
+      "declared": 32,
+      "missing": 0
+    },
+    {
+      "path": "02_Discovery/01_hpo_discovery",
+      "declared": 33,
+      "missing": 0
+    },
+    {
+      "path": "02_Discovery/02_own_benchmark_freeze",
+      "declared": 34,
+      "missing": 0
+    },
+    {
+      "path": "02_Discovery/04_optimizer_repeatability",
+      "declared": 34,
+      "missing": 0
+    },
+    {
+      "path": "03_Heldout/01_frozen_scoring",
+      "declared": 33,
+      "missing": 0
+    },
+    {
+      "path": "03_Heldout/02_cross_family_transfer",
+      "declared": 34,
+      "missing": 0
+    },
+    {
+      "path": "03_Heldout/03_pairwise_final_inference",
+      "declared": 34,
+      "missing": 0
+    },
+    {
+      "path": "04_Stress/01_frozen_scoring",
+      "declared": 33,
+      "missing": 0
+    },
+    {
+      "path": "04_Stress/02_cross_family_transfer",
+      "declared": 34,
+      "missing": 0
+    },
+    {
+      "path": "04_Stress/03_pairwise_final_inference",
+      "declared": 34,
+      "missing": 0
+    },
+    {
+      "path": "04_Stress/04_stress_v2/original_32b5506/source_snapshot",
+      "declared": 34,
+      "missing": 0
+    },
+    {
+      "path": "04_Stress/04_stress_v2/resume_77b11dd/source_snapshot",
+      "declared": 34,
+      "missing": 0
+    }
+  ],
+  "realworld_backup_sha256": {
+    "passed": 4,
+    "failed": 0
+  },
+  "limitations": [
+    "R and Docker not installed in current execution environment",
+    "Python syntax checks do not establish runtime correctness",
+    "Loader literal paths do not establish complete transitive dependencies",
+    "Provided data backups cover Real World; missing matched Stress results not recovered"
+  ]
+}
