@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "d0d5ebcf1dc82ca25f7088b3e7d6503f",
+  "parts": [
+    {
+      "bytes": 1277395,
+      "name": "part-00001.bin",
+      "sha256": "e661efdaf2d3ab05f6baede6ab36f7a9ea87fd4dc9117dfc5d1209bcf96da8dc"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "e661efdaf2d3ab05f6baede6ab36f7a9ea87fd4dc9117dfc5d1209bcf96da8dc",
+  "size_bytes": 1277395,
+  "source": {
+    "artifact_id": 14679302074,
+    "created_at": "2026-11-20T23:32:13Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T23:30:07Z",
+    "key": "actions-14679302074",
+    "name": "t3-b3-parametric-input-exgaussian-n1000-run44837231497.zip",
+    "run_id": 44837231497,
+    "size_bytes": 1277395,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14679302074/zip"
+  },
+  "storage": "git-native"
+}

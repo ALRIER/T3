@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "bd433ace2bb9c5ef027a03179a553593",
+  "parts": [
+    {
+      "bytes": 9156,
+      "name": "part-00001.bin",
+      "sha256": "e210e7fea0b1b2c6cff933cea076ce589a02ca2ae6344439716116303c940d41"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "e210e7fea0b1b2c6cff933cea076ce589a02ca2ae6344439716116303c940d41",
+  "size_bytes": 9156,
+  "source": {
+    "artifact_id": 14675880589,
+    "created_at": "2026-11-20T22:21:40Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14675880589",
+    "name": "q3-lite-score-exwald-p27-s40-n3000-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 9156,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14675880589/zip"
+  },
+  "storage": "git-native"
+}

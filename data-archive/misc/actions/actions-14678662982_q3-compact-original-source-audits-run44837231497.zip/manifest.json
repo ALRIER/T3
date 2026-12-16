@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "e5f5cdd79f6aab8c44f30dcde857a1f8",
+  "parts": [
+    {
+      "bytes": 36623,
+      "name": "part-00001.bin",
+      "sha256": "a1f81fd11cadddd4f296aaef667e7a3276854f2d49c4c96d8258c4f3409d5f5e"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "a1f81fd11cadddd4f296aaef667e7a3276854f2d49c4c96d8258c4f3409d5f5e",
+  "size_bytes": 36623,
+  "source": {
+    "artifact_id": 14678662982,
+    "created_at": "2026-11-20T23:30:37Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T23:30:07Z",
+    "key": "actions-14678662982",
+    "name": "q3-compact-original-source-audits-run44837231497.zip",
+    "run_id": 44837231497,
+    "size_bytes": 36623,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14678662982/zip"
+  },
+  "storage": "git-native"
+}
