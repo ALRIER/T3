@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "924055d1c43b80097395aa4ac5b22578",
+  "parts": [
+    {
+      "bytes": 3657114,
+      "name": "part-00001.bin",
+      "sha256": "eda2911f00da9ea5be1d9b9b45e6db05f5707522140ca595b337e20a5504f1d3"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "eda2911f00da9ea5be1d9b9b45e6db05f5707522140ca595b337e20a5504f1d3",
+  "size_bytes": 3657114,
+  "source": {
+    "artifact_id": 14672778830,
+    "created_at": "2026-11-20T21:59:21Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14672778830",
+    "name": "q3-lite-mc-weibull-p12-s47-n1000-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 3657114,
+    "source": "actions",
+    "stage": "montecarlo",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14672778830/zip"
+  },
+  "storage": "git-native"
+}

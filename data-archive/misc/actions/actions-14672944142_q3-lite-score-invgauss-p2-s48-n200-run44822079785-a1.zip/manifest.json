@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "986d1bbb2cd547ccb85af58b9789f8ba",
+  "parts": [
+    {
+      "bytes": 18348,
+      "name": "part-00001.bin",
+      "sha256": "b715129c7a123b745b4c8fb1bfe05c24e21044669186d673017c9ef1b681782a"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "b715129c7a123b745b4c8fb1bfe05c24e21044669186d673017c9ef1b681782a",
+  "size_bytes": 18348,
+  "source": {
+    "artifact_id": 14672944142,
+    "created_at": "2026-11-20T22:04:07Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14672944142",
+    "name": "q3-lite-score-invgauss-p2-s48-n200-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 18348,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14672944142/zip"
+  },
+  "storage": "git-native"
+}
