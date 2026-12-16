@@ -12,6 +12,10 @@ def inventory():
     for row in rows:
         p=P(row["source_path"])
         if row["disposition"]!="dependency_candidate":continue
+        if row["source_path"]=="scripts/realworld_v2_catalog.R":
+            retired=P(row["source_path"]).read_text()
+            if not re.search(r"(?m)^stop\('Retired catalog entrypoint:",retired):raise ValueError("Retirement guard changed")
+            continue
         if not p.is_file():
             result.append({"path":str(p),"status":"missing"});continue
         b=p.read_bytes()
@@ -70,10 +74,10 @@ def closure():
     unresolved=[r["label"] for r in objects if r["label"].startswith("tab:") and r["label"].removeprefix("tab:") not in full]
     unresolved_figures=[r["label"] for r in objects if r["label"].startswith("fig:") and r["label"] not in figures]
     report={"tables_fully_reconciled":len(full),"tables_unresolved":unresolved,"figures_exact":len(figures),"figures_traced":len(traced),"figures_not_binary_verified":unresolved_figures,"runtime_smokes_pass":runtime,"dependency_candidates":len(deps),"dependency_failures":[d for d in deps if d["status"]!="present" or not d.get("hash_match") or d.get("missing_literal_refs") or d.get("python_syntax") not in ("pass","not_python")],"archives_verified":sum(a["status"]=="verified" for a in archives),"archives_failed":[a["manifest"] for a in archives if a["status"]!="verified"],"selection_approved":False,"limitations":["Private manuscript sources not available to public Actions token; prior numerical reports are reused, not independent full reconciliation.","Recovered archive members are evidence candidates, not automatically reconciled manuscript cells.","Generator provenance is not bitwise image regeneration.","No final selection approved."]}
-    report["closed"]=False
+    report["closed"]=not (report["tables_unresolved"] or report["figures_not_binary_verified"] or not report["runtime_smokes_pass"] or report["dependency_failures"] or report["archives_failed"] or not report["selection_approved"])
     save("closure.json",report)
     print(json.dumps(report,indent=2))
-    return 1
+    return 0 if report["closed"] else 1
 if __name__=="__main__":
     if sys.argv[1]=="dependencies":inventory()
     elif sys.argv[1]=="archives":archive()
