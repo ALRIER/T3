@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "1a9eb3e1054306464bbe752d58a11de6",
+  "parts": [
+    {
+      "bytes": 2160,
+      "name": "part-00001.bin",
+      "sha256": "938984b3f961099662adb094e750f53423d78e0e29c8d000e2ccd622c115cb92"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "938984b3f961099662adb094e750f53423d78e0e29c8d000e2ccd622c115cb92",
+  "size_bytes": 2160,
+  "source": {
+    "artifact_id": 14391285287,
+    "created_at": "2026-11-18T02:08:44Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T02:07:42Z",
+    "key": "actions-14391285287",
+    "name": "t3-independent-research-archive-audit-44220954147.zip",
+    "run_id": 44220954147,
+    "size_bytes": 2160,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14391285287/zip"
+  },
+  "storage": "git-native"
+}

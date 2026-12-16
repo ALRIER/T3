@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "98e9c94d03604704181a0be6ba980990",
+  "parts": [
+    {
+      "bytes": 4218,
+      "name": "part-00001.bin",
+      "sha256": "0f5fdae7988c99bd738a78714582629e2d76a39435dc4afea5998d1d3387474e"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "0f5fdae7988c99bd738a78714582629e2d76a39435dc4afea5998d1d3387474e",
+  "size_bytes": 4218,
+  "source": {
+    "artifact_id": 14432743205,
+    "created_at": "2026-11-18T13:55:12Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T13:54:19Z",
+    "key": "actions-14432743205",
+    "name": "r1-crossed-invgauss-n200.zip",
+    "run_id": 44318493492,
+    "size_bytes": 4218,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14432743205/zip"
+  },
+  "storage": "git-native"
+}

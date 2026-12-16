@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "d046e58be00d470d9bfb4b2899edf835",
+  "parts": [
+    {
+      "bytes": 4210,
+      "name": "part-00001.bin",
+      "sha256": "c763919b5910769d25eba0350f0c35a0554630b5764536355d60bb6758bae0e6"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "c763919b5910769d25eba0350f0c35a0554630b5764536355d60bb6758bae0e6",
+  "size_bytes": 4210,
+  "source": {
+    "artifact_id": 14432678432,
+    "created_at": "2026-11-18T13:55:11Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T13:54:19Z",
+    "key": "actions-14432678432",
+    "name": "r1-crossed-exwald-n200.zip",
+    "run_id": 44318493492,
+    "size_bytes": 4210,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14432678432/zip"
+  },
+  "storage": "git-native"
+}

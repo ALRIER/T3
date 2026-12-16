@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "d8cb90fc1f48ec3566308a59e815ffeb",
+  "parts": [
+    {
+      "bytes": 3196,
+      "name": "part-00001.bin",
+      "sha256": "dd62aa4596447a188fcfb979b9a6dc929e777865cc1233df36b4eab5a30e6b22"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "dd62aa4596447a188fcfb979b9a6dc929e777865cc1233df36b4eab5a30e6b22",
+  "size_bytes": 3196,
+  "source": {
+    "artifact_id": 14430459377,
+    "created_at": "2026-11-18T13:26:57Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T13:26:30Z",
+    "key": "actions-14430459377",
+    "name": "r1-pinned-reviewer-normal.zip",
+    "run_id": 44313738898,
+    "size_bytes": 3196,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14430459377/zip"
+  },
+  "storage": "git-native"
+}

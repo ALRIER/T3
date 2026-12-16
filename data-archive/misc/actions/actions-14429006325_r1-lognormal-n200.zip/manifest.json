@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "e3ee6efaac9515d9f549d1b953342d30",
+  "parts": [
+    {
+      "bytes": 4012,
+      "name": "part-00001.bin",
+      "sha256": "b55431d468b2e9dfe373087229cc3a1418b70f3f35b84a54fce8263955b2301e"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "b55431d468b2e9dfe373087229cc3a1418b70f3f35b84a54fce8263955b2301e",
+  "size_bytes": 4012,
+  "source": {
+    "artifact_id": 14429006325,
+    "created_at": "2026-11-18T12:48:12Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T12:47:53Z",
+    "key": "actions-14429006325",
+    "name": "r1-lognormal-n200.zip",
+    "run_id": 44307352615,
+    "size_bytes": 4012,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14429006325/zip"
+  },
+  "storage": "git-native"
+}

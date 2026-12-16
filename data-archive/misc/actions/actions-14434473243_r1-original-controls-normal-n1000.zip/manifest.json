@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "987af1b1d7f7c33bfc73d3c75dfd456c",
+  "parts": [
+    {
+      "bytes": 13841,
+      "name": "part-00001.bin",
+      "sha256": "b0a2a6c958b0c450620a29a5a2593df752a693c79d7c4c87871f489ec7107f51"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "b0a2a6c958b0c450620a29a5a2593df752a693c79d7c4c87871f489ec7107f51",
+  "size_bytes": 13841,
+  "source": {
+    "artifact_id": 14434473243,
+    "created_at": "2026-11-18T14:14:01Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:13:13Z",
+    "key": "actions-14434473243",
+    "name": "r1-original-controls-normal-n1000.zip",
+    "run_id": 44321854278,
+    "size_bytes": 13841,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14434473243/zip"
+  },
+  "storage": "git-native"
+}

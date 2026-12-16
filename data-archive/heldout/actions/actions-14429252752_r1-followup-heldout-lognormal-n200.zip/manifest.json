@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "3d9a7d5ec46f32fb3cfc478ec4f3cd55",
+  "parts": [
+    {
+      "bytes": 30041,
+      "name": "part-00001.bin",
+      "sha256": "b72bbed8ffa37df29ccd1ff1fe3b77f3099f18fdbd3ee972482b88aea8504b2f"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "b72bbed8ffa37df29ccd1ff1fe3b77f3099f18fdbd3ee972482b88aea8504b2f",
+  "size_bytes": 30041,
+  "source": {
+    "artifact_id": 14429252752,
+    "created_at": "2026-11-18T13:05:13Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T13:04:31Z",
+    "key": "actions-14429252752",
+    "name": "r1-followup-heldout-lognormal-n200.zip",
+    "run_id": 44310024979,
+    "size_bytes": 30041,
+    "source": "actions",
+    "stage": "heldout",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14429252752/zip"
+  },
+  "storage": "git-native"
+}

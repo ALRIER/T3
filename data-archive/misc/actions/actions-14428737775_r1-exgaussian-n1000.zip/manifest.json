@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "cdecff6d25392aa47124787fa6172de2",
+  "parts": [
+    {
+      "bytes": 4039,
+      "name": "part-00001.bin",
+      "sha256": "b4fc56afd658f9181a021f2a96d2bda0d907c0c8ac7d83138df8f48c811a508d"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "b4fc56afd658f9181a021f2a96d2bda0d907c0c8ac7d83138df8f48c811a508d",
+  "size_bytes": 4039,
+  "source": {
+    "artifact_id": 14428737775,
+    "created_at": "2026-11-18T12:48:13Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T12:47:53Z",
+    "key": "actions-14428737775",
+    "name": "r1-exgaussian-n1000.zip",
+    "run_id": 44307352615,
+    "size_bytes": 4039,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14428737775/zip"
+  },
+  "storage": "git-native"
+}

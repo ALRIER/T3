@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "c479e906bf10581548d84eb07f45a6d9",
+  "parts": [
+    {
+      "bytes": 1867897,
+      "name": "part-00001.bin",
+      "sha256": "cbba4dd0692cfdd93c0f30af1787d0788781dc033b0f87448bc660cf71ccafd7"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "cbba4dd0692cfdd93c0f30af1787d0788781dc033b0f87448bc660cf71ccafd7",
+  "size_bytes": 1867897,
+  "source": {
+    "artifact_id": 14429547753,
+    "created_at": "2026-11-18T13:05:45Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T13:04:31Z",
+    "key": "actions-14429547753",
+    "name": "r1-followup-discovery-all-n1000.zip",
+    "run_id": 44310024979,
+    "size_bytes": 1867897,
+    "source": "actions",
+    "stage": "discovery",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14429547753/zip"
+  },
+  "storage": "git-native"
+}

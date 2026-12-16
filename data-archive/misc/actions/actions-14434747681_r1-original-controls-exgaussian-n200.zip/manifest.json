@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "aab03482c03d5fd096b68f65a99eeebb",
+  "parts": [
+    {
+      "bytes": 13920,
+      "name": "part-00001.bin",
+      "sha256": "1bf8539001771aa42abfa0d42a0adb353268e40be187eef8355129f40b78ed78"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "1bf8539001771aa42abfa0d42a0adb353268e40be187eef8355129f40b78ed78",
+  "size_bytes": 13920,
+  "source": {
+    "artifact_id": 14434747681,
+    "created_at": "2026-11-18T14:14:30Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:13:13Z",
+    "key": "actions-14434747681",
+    "name": "r1-original-controls-exgaussian-n200.zip",
+    "run_id": 44321854278,
+    "size_bytes": 13920,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14434747681/zip"
+  },
+  "storage": "git-native"
+}

@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "31065eb081645f0a5b8c279aa0b7d55f",
+  "parts": [
+    {
+      "bytes": 30131,
+      "name": "part-00001.bin",
+      "sha256": "87d4ed8bab3da83b45040886a1ad22771dc5190cc6425e1f11479d72410e45e1"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "87d4ed8bab3da83b45040886a1ad22771dc5190cc6425e1f11479d72410e45e1",
+  "size_bytes": 30131,
+  "source": {
+    "artifact_id": 14429573605,
+    "created_at": "2026-11-18T13:05:06Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T13:04:31Z",
+    "key": "actions-14429573605",
+    "name": "r1-followup-heldout-exgaussian-n1000.zip",
+    "run_id": 44310024979,
+    "size_bytes": 30131,
+    "source": "actions",
+    "stage": "heldout",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14429573605/zip"
+  },
+  "storage": "git-native"
+}

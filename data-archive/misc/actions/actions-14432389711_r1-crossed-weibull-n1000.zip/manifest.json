@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "d349deb561b3fe1e60124afefe4d929b",
+  "parts": [
+    {
+      "bytes": 4175,
+      "name": "part-00001.bin",
+      "sha256": "1224e5660e862916932f7b8b62d758f172bb8ea4b112c6458a917bac6d4c9925"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "1224e5660e862916932f7b8b62d758f172bb8ea4b112c6458a917bac6d4c9925",
+  "size_bytes": 4175,
+  "source": {
+    "artifact_id": 14432389711,
+    "created_at": "2026-11-18T13:55:04Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T13:54:19Z",
+    "key": "actions-14432389711",
+    "name": "r1-crossed-weibull-n1000.zip",
+    "run_id": 44318493492,
+    "size_bytes": 4175,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14432389711/zip"
+  },
+  "storage": "git-native"
+}

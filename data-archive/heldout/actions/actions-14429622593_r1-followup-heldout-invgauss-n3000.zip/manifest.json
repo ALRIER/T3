@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "02971940800e378a5e50f0d3716ec07f",
+  "parts": [
+    {
+      "bytes": 29790,
+      "name": "part-00001.bin",
+      "sha256": "ffc236357e0bc4c805d6700a2d376477b6c6afceae7df6098f0cab5a8e318baf"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "ffc236357e0bc4c805d6700a2d376477b6c6afceae7df6098f0cab5a8e318baf",
+  "size_bytes": 29790,
+  "source": {
+    "artifact_id": 14429622593,
+    "created_at": "2026-11-18T13:05:13Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T13:04:31Z",
+    "key": "actions-14429622593",
+    "name": "r1-followup-heldout-invgauss-n3000.zip",
+    "run_id": 44310024979,
+    "size_bytes": 29790,
+    "source": "actions",
+    "stage": "heldout",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14429622593/zip"
+  },
+  "storage": "git-native"
+}

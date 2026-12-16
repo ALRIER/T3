@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "9d427c5beb8997f7e1cae5447b359d05",
+  "parts": [
+    {
+      "bytes": 4002,
+      "name": "part-00001.bin",
+      "sha256": "4b119c576df2ddf8aca244b65e8777a2f56a4cfb644ea5487e1a1509b8815a11"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "4b119c576df2ddf8aca244b65e8777a2f56a4cfb644ea5487e1a1509b8815a11",
+  "size_bytes": 4002,
+  "source": {
+    "artifact_id": 14427564858,
+    "created_at": "2026-11-18T12:48:22Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T12:47:53Z",
+    "key": "actions-14427564858",
+    "name": "r1-weibull-n1000.zip",
+    "run_id": 44307352615,
+    "size_bytes": 4002,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14427564858/zip"
+  },
+  "storage": "git-native"
+}

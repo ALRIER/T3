@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "560f1953ec726cf0aa8cc9c643850789",
+  "parts": [
+    {
+      "bytes": 29441,
+      "name": "part-00001.bin",
+      "sha256": "f2e438b6420141e45b352f7142613e608324d44b5a2bfd306cf43a2a056a6ee1"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "f2e438b6420141e45b352f7142613e608324d44b5a2bfd306cf43a2a056a6ee1",
+  "size_bytes": 29441,
+  "source": {
+    "artifact_id": 14430500642,
+    "created_at": "2026-11-18T13:05:17Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T13:04:31Z",
+    "key": "actions-14430500642",
+    "name": "r1-followup-heldout-exwald-n200.zip",
+    "run_id": 44310024979,
+    "size_bytes": 29441,
+    "source": "actions",
+    "stage": "heldout",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14430500642/zip"
+  },
+  "storage": "git-native"
+}

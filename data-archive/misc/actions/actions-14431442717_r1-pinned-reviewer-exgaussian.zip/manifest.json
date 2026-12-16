@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "0de4450b0c5b429d0130e1ed71c8a541",
+  "parts": [
+    {
+      "bytes": 3191,
+      "name": "part-00001.bin",
+      "sha256": "7d6b60da894d01da1f71d4b60d5fc3c0a898e7fde2f608a439ff5ed33a3228ee"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "7d6b60da894d01da1f71d4b60d5fc3c0a898e7fde2f608a439ff5ed33a3228ee",
+  "size_bytes": 3191,
+  "source": {
+    "artifact_id": 14431442717,
+    "created_at": "2026-11-18T13:26:55Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T13:26:30Z",
+    "key": "actions-14431442717",
+    "name": "r1-pinned-reviewer-exgaussian.zip",
+    "run_id": 44313738898,
+    "size_bytes": 3191,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14431442717/zip"
+  },
+  "storage": "git-native"
+}

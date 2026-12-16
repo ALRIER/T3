@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "52039a466d05340f305129e3742196c7",
+  "parts": [
+    {
+      "bytes": 3984,
+      "name": "part-00001.bin",
+      "sha256": "7f953d768adcf0a39b7f02dce75cba653676efbc8d1a443d26bb082b7f874282"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "7f953d768adcf0a39b7f02dce75cba653676efbc8d1a443d26bb082b7f874282",
+  "size_bytes": 3984,
+  "source": {
+    "artifact_id": 14427584912,
+    "created_at": "2026-11-18T12:48:21Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T12:47:53Z",
+    "key": "actions-14427584912",
+    "name": "r1-invgauss-n1000.zip",
+    "run_id": 44307352615,
+    "size_bytes": 3984,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14427584912/zip"
+  },
+  "storage": "git-native"
+}
