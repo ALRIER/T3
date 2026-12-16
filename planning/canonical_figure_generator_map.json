@@ -1,0 +1,24 @@
+[
+  {
+    "path": ".github/scripts/rebuild_paper_figures.py",
+    "sha": "a6a83a475b703d02d8475b048ceacfee6605d748",
+    "outputs": [
+      "experimental_framework",
+      "results_q2_f3_winner_taxonomy",
+      "results_q2_crossfamily_realworld_original_profiles",
+      "results_q4_empirical_policy_scope"
+    ],
+    "status": "GENERATOR_IDENTIFIED_NOT_REEXECUTED",
+    "mode": "Includes a subtitle-only edit requiring an existing PNG"
+  },
+  {
+    "path": ".github/scripts/generate_q1_results_figures.py",
+    "sha": "191c18e3d20fa21b757f6183706bc324058448e7",
+    "outputs": [
+      "results_q1_de_regime_heatmap",
+      "results_q1_stage12_null_calibration"
+    ],
+    "status": "GENERATOR_IDENTIFIED_NOT_REEXECUTED",
+    "mode": "Plots fixed scientific summary values"
+  }
+]
