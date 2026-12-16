@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "849d28e1ceb24ae5697e0bea468f6e44",
+  "parts": [
+    {
+      "bytes": 18387,
+      "name": "part-00001.bin",
+      "sha256": "7c8fadfff66a51b492ba3163812dc42bb1191d4df7bb80acc94547f6516f5125"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "7c8fadfff66a51b492ba3163812dc42bb1191d4df7bb80acc94547f6516f5125",
+  "size_bytes": 18387,
+  "source": {
+    "artifact_id": 14670894911,
+    "created_at": "2026-11-20T21:53:28Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14670894911",
+    "name": "q3-lite-score-lognormal-p6-s40-n200-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 18387,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14670894911/zip"
+  },
+  "storage": "git-native"
+}

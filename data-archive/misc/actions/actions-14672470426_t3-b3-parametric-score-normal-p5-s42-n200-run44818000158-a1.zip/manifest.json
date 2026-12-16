@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "1c3a3166e7801a0a5429ff8ee24bd494",
+  "parts": [
+    {
+      "bytes": 38835,
+      "name": "part-00001.bin",
+      "sha256": "2f3697ee5953d5496a46c509caf0dfa2cc76269b4e0659ec45e5f5d333686254"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "2f3697ee5953d5496a46c509caf0dfa2cc76269b4e0659ec45e5f5d333686254",
+  "size_bytes": 38835,
+  "source": {
+    "artifact_id": 14672470426,
+    "created_at": "2026-11-20T21:30:39Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:10:53Z",
+    "key": "actions-14672470426",
+    "name": "t3-b3-parametric-score-normal-p5-s42-n200-run44818000158-a1.zip",
+    "run_id": 44818000158,
+    "size_bytes": 38835,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14672470426/zip"
+  },
+  "storage": "git-native"
+}
