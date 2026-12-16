@@ -1,6 +1,6 @@
 {
-  "archived_original_bytes": 45617285562,
-  "archived_sources": 8210,
+  "archived_original_bytes": 45718694448,
+  "archived_sources": 8229,
   "by_stage": {
     "discovery": {
       "archived": 260,
@@ -13,12 +13,12 @@
       "total": 439
     },
     "misc": {
-      "archived": 1624,
+      "archived": 1638,
       "expected_bytes": 447792306,
       "total": 1977
     },
     "montecarlo": {
-      "archived": 1034,
+      "archived": 1039,
       "expected_bytes": 22933609048,
       "total": 1320
     },
@@ -42,7 +42,7 @@
   "expected_original_bytes": 46977369799,
   "expired_unarchived": 0,
   "failed_unarchived": 0,
-  "pending_sources": 639,
+  "pending_sources": 620,
   "scope": "sources in recorded inventory only",
   "total_sources": 8849
 }
