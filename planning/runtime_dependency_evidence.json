@@ -1,0 +1,393 @@
+[
+  {
+    "path": "R/00_shared/load_all.R",
+    "sha": "4c8459c618d28d59753a0240cabcd6e858bf2c57",
+    "lines": [
+      {
+        "line": 2,
+        "text": " source(file.path(root,'R/00_shared/runtime_contract.R'),local=.GlobalEnv)"
+      },
+      {
+        "line": 3,
+        "text": " source(file.path(root,'R/00_shared/artifacts.R'),local=.GlobalEnv)"
+      },
+      {
+        "line": 11,
+        "text": " for(f in files)source(file.path(root,f),local=.GlobalEnv)"
+      },
+      {
+        "line": 13,
+        "text": " if (file.exists(confirmatory)) source(confirmatory, local = .GlobalEnv)"
+      }
+    ]
+  },
+  {
+    "path": "docker/Dockerfile.r-runtime",
+    "sha": "e110ef9ed943eb0b06baa6f60e40bdb4d914a051",
+    "lines": [
+      {
+        "line": 1,
+        "text": "FROM rocker/r-ver:4.3.3"
+      },
+      {
+        "line": 6,
+        "text": "RUN apt-get update \\"
+      },
+      {
+        "line": 7,
+        "text": " && apt-get install -y --no-install-recommends python3 \\"
+      },
+      {
+        "line": 9,
+        "text": " && R -q -e \"install.packages('https://cran.r-project.org/src/contrib/statmod_1.5.2.tar.gz', repos=NULL, type='source')\" \\"
+      },
+      {
+        "line": 11,
+        "text": " && R -q -e \"install.packages('jsonlite',repos='https://cloud.r-project.org')\""
+      }
+    ]
+  },
+  {
+    "path": "config/runtime_requirements.csv",
+    "sha": "07863d4fc24ae277405aa7d146c24aba2e28018b",
+    "lines": []
+  },
+  {
+    "path": "scripts/run_t3_default_analysis.sh",
+    "sha": "13fbc75bb576e5e7a2b96a2c5d17c3f3a17f18d7",
+    "lines": [
+      {
+        "line": 17,
+        "text": "  echo \"Usage: bash scripts/run_t3_default_analysis.sh Rscript <R_SCRIPT> [args...]\" >&2"
+      }
+    ]
+  },
+  {
+    "path": "scripts/t3_b3_montecarlo_full.R",
+    "sha": "32369ab31ef441af92f0d845b8d7ef2ad666bd73",
+    "lines": [
+      {
+        "line": 1,
+        "text": "#!/usr/bin/env Rscript"
+      },
+      {
+        "line": 10,
+        "text": "source('R/00_shared/load_all.R');t2_load('.')"
+      },
+      {
+        "line": 11,
+        "text": "source('R/00_shared/v3_scientific_adapter.R')"
+      },
+      {
+        "line": 12,
+        "text": "grid<-read.csv('config/T2_V3_B3_prospective_321_grid.csv',stringsAsFactors=FALSE)"
+      },
+      {
+        "line": 47,
+        "text": "write.csv(data.frame(role=role,family=family,seed=seed,n=n,reps=reps,"
+      },
+      {
+        "line": 49,
+        "text": " file.path(root,'manifest.csv'),row.names=FALSE)"
+      }
+    ]
+  },
+  {
+    "path": "scripts/v3_discovery_production.R",
+    "sha": "08d9950704d2b83a558f8adfea594bdcd1c3fa87",
+    "lines": [
+      {
+        "line": 1,
+        "text": "#!/usr/bin/env Rscript"
+      },
+      {
+        "line": 5,
+        "text": "source('R/00_shared/load_all.R');t2_load('.')"
+      },
+      {
+        "line": 6,
+        "text": "source('R/00_shared/pipeline.R')"
+      },
+      {
+        "line": 7,
+        "text": "source('R/00_shared/v3_scientific_adapter.R')"
+      },
+      {
+        "line": 8,
+        "text": "source('R/00_shared/v3_downstream.R')"
+      },
+      {
+        "line": 9,
+        "text": "source('R/00_shared/t3_b3_partitions.R')"
+      },
+      {
+        "line": 20,
+        "text": "if(!requireNamespace('jsonlite',quietly=TRUE))stop('jsonlite required for frozen HPO registry')"
+      },
+      {
+        "line": 63,
+        "text": " write.csv(fit$computational_ledger,file.path(out,'computational_budget_ledger.csv'),row.names=FALSE)"
+      },
+      {
+        "line": 65,
+        "text": " write.csv(fit$convergence_audit,file.path(out,'normalized_convergence.csv'),row.names=FALSE)"
+      },
+      {
+        "line": 71,
+        "text": "write.csv(w_registry,file.path(out,'frozen_w_registry.csv'),row.names=FALSE)"
+      },
+      {
+        "line": 72,
+        "text": "t3_b3_write_partition_manifest(file.path(out,'scenario_partition.csv'))"
+      },
+      {
+        "line": 78,
+        "text": "write.csv(data.frame(family=family,seed=seed,n=n,reps=500L,scenarios=length(scenario_ids),"
+      },
+      {
+        "line": 81,
+        "text": " file.path(out,'manifest.csv'),row.names=FALSE)"
+      },
+      {
+        "line": 82,
+        "text": "write.csv(data.frame(stage='Discovery',version='T2_V3_B3',family=family,seed=seed,"
+      },
+      {
+        "line": 84,
+        "text": " file.path(out,'resource_report.csv'),row.names=FALSE)"
+      },
+      {
+        "line": 94,
+        "text": "source('R/00_shared/t2_v3_b3_naming.R')"
+      }
+    ]
+  },
+  {
+    "path": "scripts/v3_heldout_frozen_production.R",
+    "sha": "45b05a3ab8e30b89e6f9c69a66ee8ad71b474cb9",
+    "lines": [
+      {
+        "line": 1,
+        "text": "#!/usr/bin/env Rscript"
+      },
+      {
+        "line": 5,
+        "text": "source('R/00_shared/load_all.R');t2_load('.')"
+      },
+      {
+        "line": 6,
+        "text": "source('R/00_shared/pipeline.R')"
+      },
+      {
+        "line": 7,
+        "text": "source('R/00_shared/v3_scientific_adapter.R')"
+      },
+      {
+        "line": 8,
+        "text": "source('R/00_shared/v3_downstream.R')"
+      },
+      {
+        "line": 9,
+        "text": "source('R/00_shared/t2_v3_b3_resources.R')"
+      },
+      {
+        "line": 10,
+        "text": "source('R/00_shared/t3_b3_partitions.R')"
+      },
+      {
+        "line": 18,
+        "text": "outcsv<-file.path(out,'scores.csv')"
+      },
+      {
+        "line": 26,
+        "text": "controlcsv<-file.path(out,'non_evolutionary_control_scores.csv')"
+      },
+      {
+        "line": 30,
+        "text": "  t3_stage_require(file.path(dirname(frozen_file),'stage_contract.rds'),"
+      },
+      {
+        "line": 81,
+        "text": "out_data<-read.csv(outcsv)"
+      },
+      {
+        "line": 82,
+        "text": "write.csv(aggregate(cbind(mse,q95)~model+training_seed,data=out_data,mean),"
+      },
+      {
+        "line": 83,
+        "text": "          file.path(out,'summary.csv'),row.names=FALSE)"
+      },
+      {
+        "line": 92,
+        "text": "source('R/00_shared/t2_v3_b3_naming.R')"
+      }
+    ]
+  },
+  {
+    "path": "scripts/v3_stress_frozen_production.R",
+    "sha": "29a1ade6a8f4a5e05248ab818d2e3c609e6767a8",
+    "lines": [
+      {
+        "line": 1,
+        "text": "#!/usr/bin/env Rscript"
+      },
+      {
+        "line": 5,
+        "text": "source('R/00_shared/load_all.R');t2_load('.')"
+      },
+      {
+        "line": 6,
+        "text": "source('R/00_shared/pipeline.R')"
+      },
+      {
+        "line": 7,
+        "text": "source('R/00_shared/v3_scientific_adapter.R')"
+      },
+      {
+        "line": 8,
+        "text": "source('R/00_shared/v3_downstream.R')"
+      },
+      {
+        "line": 9,
+        "text": "source('R/00_shared/t2_v3_b3_resources.R')"
+      },
+      {
+        "line": 10,
+        "text": "source('R/00_shared/t3_b3_partitions.R')"
+      },
+      {
+        "line": 27,
+        "text": "  t3_stage_require(file.path(dirname(source_file),'stage_contract.rds'),"
+      },
+      {
+        "line": 55,
+        "text": "  outpath<-file.path(out,'scores.csv')"
+      },
+      {
+        "line": 64,
+        "text": "summary<-read.csv(file.path(out,'scores.csv'))"
+      },
+      {
+        "line": 66,
+        "text": "write.csv(aggregate(cbind(mse,q95)~model+training_seed,data=summary,FUN=mean),"
+      },
+      {
+        "line": 67,
+        "text": "  file.path(out,'training_comparison.csv'),row.names=FALSE)"
+      },
+      {
+        "line": 69,
+        "text": " list(scores_path=file.path(out,'scores.csv'),"
+      },
+      {
+        "line": 70,
+        "text": "      score_sha256=t2_sha256(file.path(out,'scores.csv')),scenario_ids=scenario_ids),"
+      },
+      {
+        "line": 72,
+        "text": "t3_stage_postflight(file.path(out,'stage_contract.rds'),'stress',family,seed,n,expected_files=file.path(out,'scores.csv'))"
+      },
+      {
+        "line": 76,
+        "text": "source('R/00_shared/t2_v3_b3_naming.R')"
+      }
+    ]
+  },
+  {
+    "path": "scripts/v3_realworld_frozen_production.R",
+    "sha": "13bba3c47749019b46deeae46b74f821f62b7389",
+    "lines": [
+      {
+        "line": 1,
+        "text": "#!/usr/bin/env Rscript"
+      },
+      {
+        "line": 6,
+        "text": "source('R/00_shared/load_all.R');t2_load('.')"
+      },
+      {
+        "line": 7,
+        "text": "source('R/00_shared/pipeline.R')"
+      },
+      {
+        "line": 8,
+        "text": "source('R/00_shared/v3_scientific_adapter.R')"
+      },
+      {
+        "line": 9,
+        "text": "source('R/00_shared/v3_downstream.R')"
+      },
+      {
+        "line": 13,
+        "text": "if(!file.exists(Sys.getenv('T2_REALWORLD_MANIFEST','config/public_datasets.csv')))"
+      },
+      {
+        "line": 20,
+        "text": "  t3_stage_require(file.path(root,'stage_contract.rds'),"
+      },
+      {
+        "line": 46,
+        "text": "  target<-file.path(out,sprintf('train_seed%02d_scores.csv',train_seed))"
+      },
+      {
+        "line": 48,
+        "text": "  write.csv(result$scores,target,row.names=FALSE)"
+      },
+      {
+        "line": 52,
+        "text": "  list(score_files=sprintf('train_seed%02d_scores.csv',t2_v3_indices('discovery')),"
+      },
+      {
+        "line": 55,
+        "text": "t3_stage_postflight(file.path(out,'stage_contract.rds'),'realworld',family,seed,n,expected_files=file.path(out,sprintf('train_seed%02d_scores.csv',t2_v3_indices('discovery'))))"
+      }
+    ]
+  },
+  {
+    "path": "scripts/v3_cross_family_frozen_production.R",
+    "sha": "8b2d959ef9aa26ecc297540da3feb87068b08251",
+    "lines": [
+      {
+        "line": 1,
+        "text": "#!/usr/bin/env Rscript"
+      },
+      {
+        "line": 8,
+        "text": "source('R/00_shared/load_all.R');t2_load('.')"
+      },
+      {
+        "line": 11,
+        "text": "source('R/00_shared/pipeline.R');source('R/00_shared/v3_scientific_adapter.R')"
+      },
+      {
+        "line": 12,
+        "text": "source('R/00_shared/v3_downstream.R');source('R/00_shared/t2_v3_b3_resources.R')"
+      },
+      {
+        "line": 13,
+        "text": "source('R/00_shared/t3_b3_partitions.R')"
+      },
+      {
+        "line": 16,
+        "text": "eval_contract<-t3_stage_require(file.path(eval_block,'stage_contract.rds'),'montecarlo',"
+      },
+      {
+        "line": 23,
+        "text": "target<-file.path(out,'scores.csv')"
+      },
+      {
+        "line": 32,
+        "text": "  source_contract<-t3_stage_require(file.path(d,'stage_contract.rds'),'discovery',"
+      },
+      {
+        "line": 64,
+        "text": " grid_sha256=t2_sha256('config/T2_V3_B3_prospective_321_grid.csv'),"
+      },
+      {
+        "line": 68,
+        "text": "write.csv(manifest,file.path(out,'transfer_manifest.csv'),row.names=FALSE)"
+      }
+    ]
+  }
+]
