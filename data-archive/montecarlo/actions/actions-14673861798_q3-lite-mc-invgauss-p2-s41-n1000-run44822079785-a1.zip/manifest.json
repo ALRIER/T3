@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "69d16cc8baf8184447363c549d50dfeb",
+  "parts": [
+    {
+      "bytes": 3832834,
+      "name": "part-00001.bin",
+      "sha256": "5bc8e0db1eacd5e8fe1a098ff0bd33e47776976c0328abb265c8ee3f68ad6f34"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "5bc8e0db1eacd5e8fe1a098ff0bd33e47776976c0328abb265c8ee3f68ad6f34",
+  "size_bytes": 3832834,
+  "source": {
+    "artifact_id": 14673861798,
+    "created_at": "2026-11-20T22:00:33Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14673861798",
+    "name": "q3-lite-mc-invgauss-p2-s41-n1000-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 3832834,
+    "source": "actions",
+    "stage": "montecarlo",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14673861798/zip"
+  },
+  "storage": "git-native"
+}

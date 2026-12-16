@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "4725469d3c96692190cecbb6972e82fc",
+  "parts": [
+    {
+      "bytes": 9003,
+      "name": "part-00001.bin",
+      "sha256": "9c983dec39efd7c2a2f630521a977b62ba559a9374741e7f00cb2a3e9e5512ff"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "9c983dec39efd7c2a2f630521a977b62ba559a9374741e7f00cb2a3e9e5512ff",
+  "size_bytes": 9003,
+  "source": {
+    "artifact_id": 14673872208,
+    "created_at": "2026-11-20T22:15:28Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14673872208",
+    "name": "q3-lite-score-exwald-p2-s46-n200-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 9003,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14673872208/zip"
+  },
+  "storage": "git-native"
+}
