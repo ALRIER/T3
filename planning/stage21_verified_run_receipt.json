@@ -1,0 +1,88 @@
+{
+  "tables_fully_reconciled": 11,
+  "tables_unresolved": [
+    "tab:target_units",
+    "tab:q1_calibration",
+    "tab:results_scope_rates",
+    "tab:component_registry",
+    "tab:baseline_family_parameters",
+    "tab:scenario_allocation",
+    "tab:results_coverage",
+    "tab:method_stages",
+    "tab:q1_q2_resolution_bridge",
+    "tab:q2_mechanism_CI_summary",
+    "tab:q1_budget_accounting",
+    "tab:results_heldout_tiers",
+    "tab:q1_cost",
+    "tab:results_discovery_engines",
+    "tab:results_victory_taxonomy",
+    "tab:results_heldout_families",
+    "tab:results_transfer_matrix",
+    "tab:q2_f3_mechanism_appendix",
+    "tab:q2_f3_candidate_block_leaders",
+    "tab:q2_f3_candidate_mechanism_extrema",
+    "tab:q2_f3_candidate_calibration_gates",
+    "tab:q2_f3_complete_tournament_matrix",
+    "tab:stress_comparison_summary",
+    "tab:stress_historical_tiers",
+    "tab:stress_fresh_families",
+    "tab:stress_interval_examples",
+    "tab:stress_matched_tiers",
+    "tab:results_tier_examples",
+    "tab:heldout_size_detail",
+    "tab:heldout_individual_leaders",
+    "tab:results_taxonomy_rates"
+  ],
+  "figures_exact": 8,
+  "figures_traced": 14,
+  "figures_not_binary_verified": [
+    "fig:method_framework",
+    "fig:matrix_evaluation",
+    "fig:q1_regime_heatmap",
+    "fig:q2_f3_taxonomy",
+    "fig:results_transfer",
+    "fig:q4_empirical_policy_scope",
+    "fig:results_weights",
+    "fig:q1_calibration",
+    "fig:stress_historical_fresh",
+    "fig:results_benchmark_policies",
+    "fig:results_discovery_leaders",
+    "fig:stress_confirm_sample_size",
+    "fig:stress_adapted_engines",
+    "fig:stress_fresh_families",
+    "fig:stress_fresh_transfer",
+    "fig:stress_near_far",
+    "fig:rw_xfamily_profiles"
+  ],
+  "runtime_smokes_pass": true,
+  "dependency_candidates": 212,
+  "dependency_failures": [
+    {
+      "path": "scripts/realworld_v2_catalog.R",
+      "status": "present",
+      "hash_match": true,
+      "python_syntax": "not_python",
+      "r_literal_refs": [
+        "R/00_shared/t2_v3_b3_naming.R",
+        "R/04_real_datasets/legacy_sources/13_realworld_external_battery.R",
+        "R/04_real_datasets/legacy_sources/realworld_external_battery_utils.R"
+      ],
+      "missing_literal_refs": [
+        "R/04_real_datasets/legacy_sources/13_realworld_external_battery.R",
+        "R/04_real_datasets/legacy_sources/realworld_external_battery_utils.R"
+      ]
+    }
+  ],
+  "archives_verified": 6,
+  "archives_failed": [],
+  "selection_approved": false,
+  "limitations": [
+    "Private manuscript sources not available to public Actions token; prior numerical reports are reused, not independent full reconciliation.",
+    "Recovered archive members are evidence candidates, not automatically reconciled manuscript cells.",
+    "Generator provenance is not bitwise image regeneration.",
+    "No final selection approved."
+  ],
+  "closed": false,
+  "run_id": 49885241918,
+  "run_commit": "3be3105d588d430cecf9edb3d2535c35b4da7217"
+}
