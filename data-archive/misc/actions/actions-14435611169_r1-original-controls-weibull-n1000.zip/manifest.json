@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "d5e48680e61df78b03103d64320b10b4",
+  "parts": [
+    {
+      "bytes": 14885,
+      "name": "part-00001.bin",
+      "sha256": "8e156d1a9c92d135109c173a835e892258041239d4a48f9e2ceaaf55627df123"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "8e156d1a9c92d135109c173a835e892258041239d4a48f9e2ceaaf55627df123",
+  "size_bytes": 14885,
+  "source": {
+    "artifact_id": 14435611169,
+    "created_at": "2026-11-18T14:14:01Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:13:13Z",
+    "key": "actions-14435611169",
+    "name": "r1-original-controls-weibull-n1000.zip",
+    "run_id": 44321854278,
+    "size_bytes": 14885,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14435611169/zip"
+  },
+  "storage": "git-native"
+}

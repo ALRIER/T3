@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "48594daa611d49f8e5ab8e9d6fca0227",
+  "parts": [
+    {
+      "bytes": 4021,
+      "name": "part-00001.bin",
+      "sha256": "3cac47ac985453e25dfbaf85fbd4e8636ae089c36fe6cb61ded07661fd11f95f"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "3cac47ac985453e25dfbaf85fbd4e8636ae089c36fe6cb61ded07661fd11f95f",
+  "size_bytes": 4021,
+  "source": {
+    "artifact_id": 14434792685,
+    "created_at": "2026-11-18T14:15:09Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:13:13Z",
+    "key": "actions-14434792685",
+    "name": "r1-original-cost-all-n200.zip",
+    "run_id": 44321854278,
+    "size_bytes": 4021,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14434792685/zip"
+  },
+  "storage": "git-native"
+}

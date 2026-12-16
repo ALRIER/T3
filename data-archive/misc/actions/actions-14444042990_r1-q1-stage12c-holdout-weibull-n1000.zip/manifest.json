@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "cb24d833f7c4d26e4e53d58fe4b5e9f4",
+  "parts": [
+    {
+      "bytes": 2237848,
+      "name": "part-00001.bin",
+      "sha256": "903e44fbe6de9c2efa747e1329493bc0c6c6c215d12c57194d1401d88ada1f3b"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "903e44fbe6de9c2efa747e1329493bc0c6c6c215d12c57194d1401d88ada1f3b",
+  "size_bytes": 2237848,
+  "source": {
+    "artifact_id": 14444042990,
+    "created_at": "2026-11-18T16:06:07Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:04:54Z",
+    "key": "actions-14444042990",
+    "name": "r1-q1-stage12c-holdout-weibull-n1000.zip",
+    "run_id": 44343019150,
+    "size_bytes": 2237848,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14444042990/zip"
+  },
+  "storage": "git-native"
+}

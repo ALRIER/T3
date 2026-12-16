@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "02a8214d3b2138d473fd62c6ffd45c08",
+  "parts": [
+    {
+      "bytes": 66815,
+      "name": "part-00001.bin",
+      "sha256": "9f315d34750d68b0d1a0ed030202dfc58cef6f28179e5c44aa9f7b38fe723358"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "9f315d34750d68b0d1a0ed030202dfc58cef6f28179e5c44aa9f7b38fe723358",
+  "size_bytes": 66815,
+  "source": {
+    "artifact_id": 14440320552,
+    "created_at": "2026-11-18T15:05:46Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T15:05:14Z",
+    "key": "actions-14440320552",
+    "name": "r1-stages5-12a-hpo-exgaussian-n3000.zip",
+    "run_id": 44331514516,
+    "size_bytes": 66815,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14440320552/zip"
+  },
+  "storage": "git-native"
+}

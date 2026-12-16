@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "c0b508da36568238793e8c385224fe3f",
+  "parts": [
+    {
+      "bytes": 32991,
+      "name": "part-00001.bin",
+      "sha256": "6bc6f3e12d0963fce60f9904fd3ace9be9dcbdc72a2a48ecee4377adee2b67e4"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "6bc6f3e12d0963fce60f9904fd3ace9be9dcbdc72a2a48ecee4377adee2b67e4",
+  "size_bytes": 32991,
+  "source": {
+    "artifact_id": 14436145743,
+    "created_at": "2026-11-18T14:18:52Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:16:14Z",
+    "key": "actions-14436145743",
+    "name": "r1-rescue-q95-exgaussian-n1000.zip",
+    "run_id": 44322411124,
+    "size_bytes": 32991,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14436145743/zip"
+  },
+  "storage": "git-native"
+}

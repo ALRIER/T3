@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "d8b6b5f0e399baa59209abadd972ceee",
+  "parts": [
+    {
+      "bytes": 122149,
+      "name": "part-00001.bin",
+      "sha256": "5576c2831aa137251d54487e900d9a53ce37ac0c7d228871789d4a606b1784be"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "5576c2831aa137251d54487e900d9a53ce37ac0c7d228871789d4a606b1784be",
+  "size_bytes": 122149,
+  "source": {
+    "artifact_id": 14439462912,
+    "created_at": "2026-11-18T15:13:05Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T15:10:39Z",
+    "key": "actions-14439462912",
+    "name": "r1-stage5b-recovery-run44332565809.zip",
+    "run_id": 44332565809,
+    "size_bytes": 122149,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14439462912/zip"
+  },
+  "storage": "git-native"
+}

@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "4dee746d26d2d8ab2ab6cf978a5bd2b9",
+  "parts": [
+    {
+      "bytes": 35353,
+      "name": "part-00001.bin",
+      "sha256": "493fc663bfb2c5ed55b491e1d7f138021c28cc73cbfe0315a1f131df24140bb8"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "493fc663bfb2c5ed55b491e1d7f138021c28cc73cbfe0315a1f131df24140bb8",
+  "size_bytes": 35353,
+  "source": {
+    "artifact_id": 14434723603,
+    "created_at": "2026-11-18T14:18:57Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:16:14Z",
+    "key": "actions-14434723603",
+    "name": "r1-rescue-q95-weibull-n1000.zip",
+    "run_id": 44322411124,
+    "size_bytes": 35353,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14434723603/zip"
+  },
+  "storage": "git-native"
+}

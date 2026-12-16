@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "968eb7575652ec9bb8ba65d1f0d07248",
+  "parts": [
+    {
+      "bytes": 14988,
+      "name": "part-00001.bin",
+      "sha256": "cd7f5d006875368a22a8ba640b98311a6161164df83afc703e9bc669a4f5ed92"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "cd7f5d006875368a22a8ba640b98311a6161164df83afc703e9bc669a4f5ed92",
+  "size_bytes": 14988,
+  "source": {
+    "artifact_id": 14435731361,
+    "created_at": "2026-11-18T14:14:32Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:13:13Z",
+    "key": "actions-14435731361",
+    "name": "r1-original-controls-invgauss-n3000.zip",
+    "run_id": 44321854278,
+    "size_bytes": 14988,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14435731361/zip"
+  },
+  "storage": "git-native"
+}

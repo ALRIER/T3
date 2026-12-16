@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "0e0296d45ccd0354c9b81616f76da05b",
+  "parts": [
+    {
+      "bytes": 32731,
+      "name": "part-00001.bin",
+      "sha256": "0ded53fde2bebe10e2e6599c49f78d767770ef9b4f03e0da5829f86da25bef44"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "0ded53fde2bebe10e2e6599c49f78d767770ef9b4f03e0da5829f86da25bef44",
+  "size_bytes": 32731,
+  "source": {
+    "artifact_id": 14436121054,
+    "created_at": "2026-11-18T14:17:36Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:16:14Z",
+    "key": "actions-14436121054",
+    "name": "r1-rescue-q95-normal-n200.zip",
+    "run_id": 44322411124,
+    "size_bytes": 32731,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14436121054/zip"
+  },
+  "storage": "git-native"
+}

@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "5141de761cdd9050e512ab304aca2d5a",
+  "parts": [
+    {
+      "bytes": 71096,
+      "name": "part-00001.bin",
+      "sha256": "2c83cef75dc685af79e84df33478606286b43f493ce6b4e470a4f05d24dddfb4"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "2c83cef75dc685af79e84df33478606286b43f493ce6b4e470a4f05d24dddfb4",
+  "size_bytes": 71096,
+  "source": {
+    "artifact_id": 14439172628,
+    "created_at": "2026-11-18T15:05:37Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T15:05:14Z",
+    "key": "actions-14439172628",
+    "name": "r1-stages5-12a-hpo-invgauss-n200.zip",
+    "run_id": 44331514516,
+    "size_bytes": 71096,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14439172628/zip"
+  },
+  "storage": "git-native"
+}

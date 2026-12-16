@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "8fcd36a81825c480e668992dec9eba0a",
+  "parts": [
+    {
+      "bytes": 69364,
+      "name": "part-00001.bin",
+      "sha256": "29741ac10062f82f28cc11b41cf21d22145f676bace4da9f41df0617b4e5c766"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "29741ac10062f82f28cc11b41cf21d22145f676bace4da9f41df0617b4e5c766",
+  "size_bytes": 69364,
+  "source": {
+    "artifact_id": 14438748686,
+    "created_at": "2026-11-18T15:05:45Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T15:05:14Z",
+    "key": "actions-14438748686",
+    "name": "r1-stages5-12a-hpo-lognormal-n1000.zip",
+    "run_id": 44331514516,
+    "size_bytes": 69364,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14438748686/zip"
+  },
+  "storage": "git-native"
+}

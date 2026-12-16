@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "2546bc608a83fcab06d6f62122c63c3e",
+  "parts": [
+    {
+      "bytes": 1147024,
+      "name": "part-00001.bin",
+      "sha256": "d7db4952080ad83c039643dba602544e10a147d6ae62cd3656af3583ae333164"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "d7db4952080ad83c039643dba602544e10a147d6ae62cd3656af3583ae333164",
+  "size_bytes": 1147024,
+  "source": {
+    "artifact_id": 14442194034,
+    "created_at": "2026-11-18T15:50:35Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T15:49:39Z",
+    "key": "actions-14442194034",
+    "name": "r1-q1-stage12-exwald-n200.zip",
+    "run_id": 44340092503,
+    "size_bytes": 1147024,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14442194034/zip"
+  },
+  "storage": "git-native"
+}

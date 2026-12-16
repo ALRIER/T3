@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "9cb6c77de9891dfa673687402d738a81",
+  "parts": [
+    {
+      "bytes": 13702,
+      "name": "part-00001.bin",
+      "sha256": "c0f528a99bc9809a86354322feeb394cccdd670a6b9fcb28262ab5ca6254d3b3"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "c0f528a99bc9809a86354322feeb394cccdd670a6b9fcb28262ab5ca6254d3b3",
+  "size_bytes": 13702,
+  "source": {
+    "artifact_id": 14435127166,
+    "created_at": "2026-11-18T14:14:51Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:13:13Z",
+    "key": "actions-14435127166",
+    "name": "r1-original-controls-exwald-n3000.zip",
+    "run_id": 44321854278,
+    "size_bytes": 13702,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14435127166/zip"
+  },
+  "storage": "git-native"
+}

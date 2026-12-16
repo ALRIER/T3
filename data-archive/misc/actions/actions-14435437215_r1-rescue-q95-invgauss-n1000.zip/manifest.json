@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "10ea21f596d967b50e5e9648a8b2b9f2",
+  "parts": [
+    {
+      "bytes": 34942,
+      "name": "part-00001.bin",
+      "sha256": "62228e0e2784146729428164d2ae523e65c726bc3256f3e1474947cbf1c60576"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "62228e0e2784146729428164d2ae523e65c726bc3256f3e1474947cbf1c60576",
+  "size_bytes": 34942,
+  "source": {
+    "artifact_id": 14435437215,
+    "created_at": "2026-11-18T14:18:53Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:16:14Z",
+    "key": "actions-14435437215",
+    "name": "r1-rescue-q95-invgauss-n1000.zip",
+    "run_id": 44322411124,
+    "size_bytes": 34942,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14435437215/zip"
+  },
+  "storage": "git-native"
+}

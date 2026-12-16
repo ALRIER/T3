@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "0c23d12c0fb78be8609ee6d49ce6ac51",
+  "parts": [
+    {
+      "bytes": 216921,
+      "name": "part-00001.bin",
+      "sha256": "3624af92c9b1aa947559212fb558cbe8bf429a506b577c5bdc4b96b3f93e1305"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "3624af92c9b1aa947559212fb558cbe8bf429a506b577c5bdc4b96b3f93e1305",
+  "size_bytes": 216921,
+  "source": {
+    "artifact_id": 14435389651,
+    "created_at": "2026-11-18T14:30:53Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:29:13Z",
+    "key": "actions-14435389651",
+    "name": "r1-final-scientific-publication-run44324757704.zip",
+    "run_id": 44324757704,
+    "size_bytes": 216921,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14435389651/zip"
+  },
+  "storage": "git-native"
+}

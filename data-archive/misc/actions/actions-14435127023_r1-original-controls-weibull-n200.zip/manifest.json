@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "24514e3d5a33e5af8682b2e6a5e2df96",
+  "parts": [
+    {
+      "bytes": 14297,
+      "name": "part-00001.bin",
+      "sha256": "6e860898d2055b7609a2a30519194c8b50a920165196a511ebd16134a6dce7ca"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "6e860898d2055b7609a2a30519194c8b50a920165196a511ebd16134a6dce7ca",
+  "size_bytes": 14297,
+  "source": {
+    "artifact_id": 14435127023,
+    "created_at": "2026-11-18T14:14:05Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T14:13:13Z",
+    "key": "actions-14435127023",
+    "name": "r1-original-controls-weibull-n200.zip",
+    "run_id": 44321854278,
+    "size_bytes": 14297,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14435127023/zip"
+  },
+  "storage": "git-native"
+}

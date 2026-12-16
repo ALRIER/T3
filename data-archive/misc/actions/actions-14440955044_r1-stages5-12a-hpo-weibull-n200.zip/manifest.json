@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "381a014a37e307356b9d355702e0e577",
+  "parts": [
+    {
+      "bytes": 69665,
+      "name": "part-00001.bin",
+      "sha256": "0188658b8918b990f044adb4c839fb6222b89407bd4787ce3489a2b51360594f"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "0188658b8918b990f044adb4c839fb6222b89407bd4787ce3489a2b51360594f",
+  "size_bytes": 69665,
+  "source": {
+    "artifact_id": 14440955044,
+    "created_at": "2026-11-18T15:05:36Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T15:05:14Z",
+    "key": "actions-14440955044",
+    "name": "r1-stages5-12a-hpo-weibull-n200.zip",
+    "run_id": 44331514516,
+    "size_bytes": 69665,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14440955044/zip"
+  },
+  "storage": "git-native"
+}

@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "c76e9d58888bb7b81d56676b5024b41a",
+  "parts": [
+    {
+      "bytes": 72067,
+      "name": "part-00001.bin",
+      "sha256": "f9e75d0fc2faf6f7e598dcbd6105de680c246573ee24d6d4d86b6d6a7377e18f"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "f9e75d0fc2faf6f7e598dcbd6105de680c246573ee24d6d4d86b6d6a7377e18f",
+  "size_bytes": 72067,
+  "source": {
+    "artifact_id": 14440070763,
+    "created_at": "2026-11-18T15:05:37Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T15:05:14Z",
+    "key": "actions-14440070763",
+    "name": "r1-stages5-12a-hpo-exwald-n3000.zip",
+    "run_id": 44331514516,
+    "size_bytes": 72067,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14440070763/zip"
+  },
+  "storage": "git-native"
+}

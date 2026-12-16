@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "87ef75dd108c55686a7ac45a5b8c069d",
+  "parts": [
+    {
+      "bytes": 66232,
+      "name": "part-00001.bin",
+      "sha256": "edd076ded2fcfa2c4e8143e1ededb8f0f26c2a13e2e824f4c70174aa5271a9a0"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "edd076ded2fcfa2c4e8143e1ededb8f0f26c2a13e2e824f4c70174aa5271a9a0",
+  "size_bytes": 66232,
+  "source": {
+    "artifact_id": 14440525052,
+    "created_at": "2026-11-18T15:05:44Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T15:05:14Z",
+    "key": "actions-14440525052",
+    "name": "r1-stages5-12a-hpo-normal-n200.zip",
+    "run_id": 44331514516,
+    "size_bytes": 66232,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14440525052/zip"
+  },
+  "storage": "git-native"
+}
