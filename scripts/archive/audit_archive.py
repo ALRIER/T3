@@ -77,17 +77,21 @@ def audit():
             content=f.read_bytes()
             expected=(f"version https://git-lfs.github.com/spec/v1\n"
                 f"oid sha256:{p['sha256']}\nsize {p['bytes']}\n").encode()
-            if content!=expected:
-                errors.append("LFS_POINTER_MISMATCH "+name)
+            if f.suffix==".lfs":
+                if content!=expected:errors.append("LFS_POINTER_MISMATCH "+name)
+            elif f.suffix==".bin":
+                if len(content)!=p["bytes"] or hashlib.sha256(content).hexdigest()!=p["sha256"]:
+                    errors.append("GIT_NATIVE_PART_MISMATCH "+name)
+            else:errors.append("UNKNOWN_PART_STORAGE "+name)
             if p["bytes"]<=0 or p["bytes"]>32*1024*1024:
                 errors.append("INVALID_PART_SIZE "+name)
             part_bytes+=p["bytes"]
         # Choose a moderate sized object in each stage for actual LFS-byte verification.
-        if m["parts"] and 100_000<=m["size_bytes"]<=20_000_000:
+        if m["parts"] and all(p["name"].endswith(".lfs") for p in m["parts"]) and 100_000<=m["size_bytes"]<=20_000_000:
             sample_options[item["stage"]].append((m["size_bytes"],item["key"],str(d.relative_to(ROOT))))
     # Walk manifest and parts in repository to find orphans, uncatalogued members.
     actual_manifests={str(x.relative_to(ROOT)) for x in STORE.glob("*/**/manifest.json")}
-    actual_parts={str(x.relative_to(ROOT)) for x in STORE.glob("*/**/part-*.lfs")}
+    actual_parts={str(x.relative_to(ROOT)) for suffix in (".lfs",".bin") for x in STORE.glob("*/**/part-*"+suffix)}
     if len(actual_manifests)!=manifest_count:
         errors.append(f"ORPHAN_OR_MISSING_MANIFESTS actual={len(actual_manifests)} expected={manifest_count}")
     orphans=actual_parts-seen_paths
@@ -151,7 +155,7 @@ def audit():
         "errors":errors[:200],
         "warnings":warn,
         "structural_pass":len(errors)==0,
-        "NOTE":"This checks all manifests and LFS Git pointer hashes/sizes, not underlying LFS object availability. Separate staged download/reconstruction required."
+        "NOTE":"This checks all manifests, native Git part bytes and LFS pointer hashes/sizes, not underlying LFS object availability. Separate staged download/reconstruction required."
     }
     (OUT/"audit_summary.json").write_text(json.dumps(report,indent=2)+"\n")
     print("INDEPENDENT_AUDIT_REPORT",json.dumps({k:v for k,v in report.items() if k not in ("sample_targets","stage_counts","errors","warnings")}),flush=True)

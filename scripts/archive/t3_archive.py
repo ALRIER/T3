@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Lossless Actions + Zenodo experiment archive inside ALRIER/T3.
 Inventory every available Actions artifact, including intermediate and failed-run files.
-Publish original ZIP bytes as 32 MiB Git-LFS chunks with SHA-256 manifests.
+Publish original ZIP bytes as 32 MiB chunks with SHA-256 manifests.
+Existing Git LFS archives are immutable; new recovery batches may use normal Git binary parts.
 No experimental calculations are rerun.
 """
 import argparse, hashlib, json, os, pathlib, re, shutil, sys, time
@@ -16,7 +17,9 @@ REPO=os.environ.get("GITHUB_REPOSITORY","ALRIER/T3")
 TOKEN=os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
 ZENODO_ID="24174965"
 CHUNK_SIZE=32*1024*1024
-MAX_BATCH_BYTES=720*1024*1024
+MAX_BATCH_BYTES=100*1024*1024
+PART_SUFFIX=os.environ.get("T3_ARCHIVE_PART_SUFFIX",".lfs")
+if PART_SUFFIX not in {".lfs",".bin"}:raise ValueError("Unsupported archive storage suffix")
 STAGES=["montecarlo","discovery","heldout","stress","realworld","provenance","misc"]
 KNOWN_RUNS={
 "montecarlo":{40239277660},
@@ -143,12 +146,12 @@ def stream_parts(item):
     def open_part():
         nonlocal part,index,part_size,part_sha
         index+=1;part_size=0;part_sha=hashlib.sha256()
-        part=(folder/f"part-{index:05d}.lfs").open("wb")
+        part=(folder/f"part-{index:05d}{PART_SUFFIX}").open("wb")
     def close_part():
         nonlocal part
         if part:
             part.close()
-            parts.append({"name":f"part-{index:05d}.lfs",
+            parts.append({"name":f"part-{index:05d}{PART_SUFFIX}",
                "bytes":part_size,"sha256":part_sha.hexdigest()})
             part=None
     try:
@@ -175,6 +178,7 @@ def stream_parts(item):
             raise RuntimeError("Zenodo checksum mismatch")
         manifest={"schema_version":1,"source":item,"sha256":digest.hexdigest(),
           "md5":md5.hexdigest(),"size_bytes":size,"chunk_size":CHUNK_SIZE,
+          "storage":"git-lfs" if PART_SUFFIX==".lfs" else "git-native",
           "parts":parts,"complete":True}
         (folder/"manifest.json").write_text(json.dumps(manifest,indent=2,sort_keys=True)+"\n")
         print("ARCHIVED",item["key"],size,"bytes",len(parts),"parts",flush=True)

@@ -1,11 +1,6 @@
 name: T3 Independent Research Archive Completeness Audit
 run-name: "Deep audit: all manifest/LFS pointers, live Actions crosswalk, sampled reconstruction"
 on:
-  push:
-    branches: [main]
-    paths:
-      - .github/workflows/t3-archive-independent-audit.yml
-      - scripts/archive/audit_archive.py
   workflow_dispatch:
 permissions:
   contents: read
