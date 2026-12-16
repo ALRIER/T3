@@ -1,5 +1,5 @@
 name: T3 Complete Experiment Archive to Repository
-run-name: "Archive all recoverable T3 experiment outputs into stage folders"
+run-name: "T3 additive recovery | preserve all historical and newly available original artifacts"
 on:
   push:
     branches: [main]
@@ -15,7 +15,7 @@ on:
         description: Archive mode
       max_items:
         type: number
-        default: 8
+        default: 80
         description: Sources per batch
 permissions:
   contents: write

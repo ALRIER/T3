@@ -59,10 +59,14 @@ def stage_for(name,run):
     return "misc"
 
 def source_catalog():
-    items=[];page=1
+    items=[];page=1;listed=0;expected_total=None
     while True:
         j=http_json(f"https://api.github.com/repos/{REPO}/actions/artifacts?per_page=100&page={page}",True)
         batch=j.get("artifacts",[])
+        total=int(j["total_count"])
+        if expected_total is None:expected_total=total
+        elif total!=expected_total:raise RuntimeError("Actions inventory changed during pagination; retry without replacing catalog")
+        listed+=len(batch)
         for a in batch:
             if a["name"].startswith("t3-complete-archive-"):continue
             run=(a.get("workflow_run") or {}).get("id",0)
@@ -73,7 +77,7 @@ def source_catalog():
               "expired_at_inventory":bool(a.get("expired")),
               "url":f"https://api.github.com/repos/{REPO}/actions/artifacts/{a['id']}/zip"})
         if len(batch)<100:
-            if len(items)>j.get("total_count",len(items)):raise ValueError("Artifact pagination mismatch")
+            if listed!=expected_total:raise RuntimeError(f"Artifact pagination mismatch: {listed} != {expected_total}")
             break
         page+=1
     if not items:raise RuntimeError("Actions artifact listing is empty; refusing incomplete archive")
@@ -210,9 +214,32 @@ def main():
     REPORT.mkdir(exist_ok=True)
     (REPORT/"next.txt").write_text("stop\n")
     if args.mode=="inventory":
-        cat=source_catalog()
+        # Refresh additively: an expired/deleted Actions source must never
+        # disappear from the permanent inventory, and its original archive
+        # path and source metadata must remain immutable.
+        fresh=source_catalog()
+        previous=json.loads(CATALOG.read_text()) if CATALOG.exists() else {"sources":[]}
+        by_key={i["key"]:i for i in previous["sources"]}
+        added=[]
+        for item in fresh["sources"]:
+            if item["key"] not in by_key:
+                by_key[item["key"]]=item
+                added.append(item["key"])
+        cat={**fresh,"sources":list(by_key.values())}
         CATALOG.parent.mkdir(parents=True,exist_ok=True)
+        live_keys={i["key"] for i in fresh["sources"]}
+        refresh={"previous_sources":len(previous["sources"]),
+                 "live_sources":len(live_keys),
+                 "new_sources":len(added),
+                 "retained_sources_no_longer_listed":len(set(by_key)-live_keys),
+                 "merged_sources":len(by_key),
+                 "new_keys":added,
+                 "utc":time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime())}
+        # Append a permanent history rather than overwriting the original audit.
+        with (CATALOG.parent/"inventory_refresh_history.jsonl").open("a") as f:
+            f.write(json.dumps(refresh,sort_keys=True)+"\n")
         CATALOG.write_text(json.dumps(cat,indent=2,sort_keys=True)+"\n")
+        print("ADDITIVE_INVENTORY_REFRESH",json.dumps({k:v for k,v in refresh.items() if k!="new_keys"}),flush=True)
         info=status(cat)
         if info["pending_sources"]:(REPORT/"next.txt").write_text("publish\n")
         print("INVENTORY",json.dumps(info),flush=True)
