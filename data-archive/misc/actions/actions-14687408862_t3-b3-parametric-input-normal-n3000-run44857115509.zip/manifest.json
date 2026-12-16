@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "557d0f13681003a02ab14b2535019181",
+  "parts": [
+    {
+      "bytes": 1284229,
+      "name": "part-00001.bin",
+      "sha256": "bcd65ae57f9e18e7e5ed359a46b5d44ad7103960260555016adb65be707dcd76"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "bcd65ae57f9e18e7e5ed359a46b5d44ad7103960260555016adb65be707dcd76",
+  "size_bytes": 1284229,
+  "source": {
+    "artifact_id": 14687408862,
+    "created_at": "2026-11-21T02:41:20Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-19T02:39:51Z",
+    "key": "actions-14687408862",
+    "name": "t3-b3-parametric-input-normal-n3000-run44857115509.zip",
+    "run_id": 44857115509,
+    "size_bytes": 1284229,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14687408862/zip"
+  },
+  "storage": "git-native"
+}

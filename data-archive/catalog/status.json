@@ -1,6 +1,6 @@
 {
-  "archived_original_bytes": 46949957696,
-  "archived_sources": 8825,
+  "archived_original_bytes": 46977369799,
+  "archived_sources": 8849,
   "by_stage": {
     "discovery": {
       "archived": 260,
@@ -13,7 +13,7 @@
       "total": 439
     },
     "misc": {
-      "archived": 1953,
+      "archived": 1977,
       "expected_bytes": 447792306,
       "total": 1977
     },
@@ -38,11 +38,11 @@
       "total": 1035
     }
   },
-  "complete": false,
+  "complete": true,
   "expected_original_bytes": 46977369799,
   "expired_unarchived": 0,
   "failed_unarchived": 0,
-  "pending_sources": 24,
+  "pending_sources": 0,
   "scope": "sources in recorded inventory only",
   "total_sources": 8849
 }
