@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "641e8595aae32baa7eb45104f1b29aca",
+  "parts": [
+    {
+      "bytes": 17866370,
+      "name": "part-00001.bin",
+      "sha256": "f08e7b52042e5f6d489c6eb7ef622dc7e08f79303fb530b0c444e4b80beb0872"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "f08e7b52042e5f6d489c6eb7ef622dc7e08f79303fb530b0c444e4b80beb0872",
+  "size_bytes": 17866370,
+  "source": {
+    "artifact_id": 14671717908,
+    "created_at": "2026-11-20T21:29:21Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:10:53Z",
+    "key": "actions-14671717908",
+    "name": "t3-b3-parametric-mc-normal-p6-s44-n200-run44818000158-a1.zip",
+    "run_id": 44818000158,
+    "size_bytes": 17866370,
+    "source": "actions",
+    "stage": "montecarlo",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14671717908/zip"
+  },
+  "storage": "git-native"
+}
