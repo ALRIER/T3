@@ -1,0 +1,176 @@
+{
+  "loader_sha": "4c8459c618d28d59753a0240cabcd6e858bf2c57",
+  "dependencies": [
+    {
+      "path": "R/00_shared/runtime_contract.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/00_shared/artifacts.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/00_shared/config.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/00_shared/estimators_26.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/00_shared/models.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/00_shared/t3_b3_partitions.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/01_monte_carlo/distributions.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/01_monte_carlo/contamination.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/01_monte_carlo/scenarios.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/01_monte_carlo/empirical_anchoring.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/01_monte_carlo/historical_audits.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/01_monte_carlo/design.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/02_discovery/matrix_fitness.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/02_discovery/pareto.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/02_discovery/adaptive_stop.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/02_discovery/nsga2.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/02_discovery/evolutionary_competitors.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/02_discovery/three_candidate_selection.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/02_discovery/portfolio_three.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/03_heldout/frozen_evaluation.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/03_heldout/heldout_audit.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/04_real_datasets/frozen_realworld.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/04_real_datasets/realworld_integrated.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/04_real_datasets/dataset_pipeline.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/04_real_datasets/realworld_adapter.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/05_audits/precision_and_checks.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/05_audits/shared_inference.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/05_audits/hierarchical_taxonomy.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/05_audits/q95_ci_v3.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/05_audits/stage_inference.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/05_audits/benchmark_tournament.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/05_audits/q95_and_stage_fdr.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/05_audits/stress_runner.R",
+      "in_inventory": true,
+      "type": "required"
+    },
+    {
+      "path": "R/06_confirmatory/confirmatory.R",
+      "in_inventory": true,
+      "type": "conditional"
+    }
+  ],
+  "scope": "Loader-declared paths checked against inventory; transitive and execution tests pending."
+}
