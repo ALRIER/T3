@@ -1,0 +1,90 @@
+name: Stage 2.1 evidence validation
+on:
+  push:
+    branches: ['migration/stage-2-1']
+    paths: ['.github/workflows/stage21-validation.yml', 'planning/validate_stage21.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage21-validation
+  cancel-in-progress: false
+jobs:
+  dependencies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GIT_LFS_SKIP_SMUDGE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          sparse-checkout: |
+            planning
+            R
+            scripts
+            config
+            docker
+      - run: python3 planning/validate_stage21.py dependencies
+      - name: Build original runtime and run bounded tests
+        shell: bash
+        run: |
+          set +e
+          mkdir -p stage21-report
+          (
+            set -e
+            docker build -f docker/Dockerfile.r-runtime -t stage21-runtime .
+            docker run --rm -v "$PWD:/github/workspace" -w /github/workspace stage21-runtime Rscript -e 'source("R/00_shared/runtime_contract.R"); t2_check_runtime(strict=TRUE); for (f in list.files("R", pattern="[.]R$", recursive=TRUE, full.names=TRUE)) parse(f); source("R/00_shared/load_all.R"); t2_load(".")'
+            docker run --rm -v "$PWD:/github/workspace" -w /github/workspace stage21-runtime Rscript scripts/t3_common_n_contract_smoke.R
+            docker run --rm -v "$PWD:/github/workspace" -w /github/workspace stage21-runtime Rscript scripts/t3_common_w_selection_smoke.R
+          ) > stage21-report/runtime.log 2>&1
+          rc=$?
+          echo "$rc" > stage21-report/runtime.exit
+          cat stage21-report/runtime.log
+          exit "$rc"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stage21-dependencies
+          path: stage21-report/
+  archive-recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GIT_LFS_SKIP_SMUDGE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          sparse-checkout: |
+            planning
+            scripts/archive
+            data-archive/heldout/actions
+            data-archive/stress/actions
+      - run: python3 planning/validate_stage21.py archives
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stage21-archives
+          path: stage21-report/
+  closure:
+    if: always()
+    needs: [dependencies, archive-recovery]
+    runs-on: ubuntu-latest
+    env:
+      GIT_LFS_SKIP_SMUDGE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: planning
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: stage21-*
+          path: stage21-report
+          merge-multiple: true
+      - run: python3 planning/validate_stage21.py closure
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stage21-closure
+          path: stage21-report/closure.json
