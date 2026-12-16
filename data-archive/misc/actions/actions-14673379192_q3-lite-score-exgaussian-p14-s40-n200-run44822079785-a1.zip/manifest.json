@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "6e3d6a3b9d35ebd0fb24d7449fd8ce4c",
+  "parts": [
+    {
+      "bytes": 18336,
+      "name": "part-00001.bin",
+      "sha256": "8b0efaeeeb269731e65e280fb5b0ea2376dec55cd12cd7adc00c35a6b6b0609a"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "8b0efaeeeb269731e65e280fb5b0ea2376dec55cd12cd7adc00c35a6b6b0609a",
+  "size_bytes": 18336,
+  "source": {
+    "artifact_id": 14673379192,
+    "created_at": "2026-11-20T22:11:25Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14673379192",
+    "name": "q3-lite-score-exgaussian-p14-s40-n200-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 18336,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14673379192/zip"
+  },
+  "storage": "git-native"
+}
