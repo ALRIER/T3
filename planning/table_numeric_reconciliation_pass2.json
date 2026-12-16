@@ -1,0 +1,1732 @@
+[
+  {
+    "label": "q2_f3_breadth",
+    "path": "Q2/F3/runs/44622921203/publication/Q2_F3_TABLE_FOUR_ENGINE_NEIGHBORHOOD.csv",
+    "sha": "8d95755e3b2625521b8d4ffe102434567cb65f3e",
+    "checks": [
+      {
+        "row": "GA & Selected classical & 72/180 & 0/180 & 7.0\\% & 0.0 \\\\",
+        "printed": [
+          72,
+          180,
+          0,
+          180,
+          7,
+          0
+        ],
+        "expected": [
+          72,
+          180,
+          0,
+          180,
+          7,
+          0
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "NSGA-II & Selected classical & 80/180 & 0/180 & 7.7\\% & 0.0 \\\\",
+        "printed": [
+          80,
+          180,
+          0,
+          180,
+          7.7,
+          0
+        ],
+        "expected": [
+          80,
+          180,
+          0,
+          180,
+          7.7,
+          0
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "DE & Selected classical & 88/180 & 0/180 & 17.6\\% & 0.0 \\\\",
+        "printed": [
+          88,
+          180,
+          0,
+          180,
+          17.6,
+          0
+        ],
+        "expected": [
+          88,
+          180,
+          0,
+          180,
+          17.6,
+          0
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Dirichlet & Selected classical & 83/180 & 0/180 & 8.2\\% & 0.0 \\\\",
+        "printed": [
+          83,
+          180,
+          0,
+          180,
+          8.2,
+          0
+        ],
+        "expected": [
+          83,
+          180,
+          0,
+          180,
+          8.2,
+          0
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "GA & Sample mean & 180/180 & 0/180 & 91.8\\% & 18.5 \\\\",
+        "printed": [
+          180,
+          180,
+          0,
+          180,
+          91.8,
+          18.5
+        ],
+        "expected": [
+          180,
+          180,
+          0,
+          180,
+          91.8,
+          18.5
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "NSGA-II & Sample mean & 180/180 & 0/180 & 91.9\\% & 18.5 \\\\",
+        "printed": [
+          180,
+          180,
+          0,
+          180,
+          91.9,
+          18.5
+        ],
+        "expected": [
+          180,
+          180,
+          0,
+          180,
+          91.9,
+          18.5
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "DE & Sample mean & 180/180 & 0/180 & 91.7\\% & 17.5 \\\\",
+        "printed": [
+          180,
+          180,
+          0,
+          180,
+          91.7,
+          17.5
+        ],
+        "expected": [
+          180,
+          180,
+          0,
+          180,
+          91.7,
+          17.5
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Dirichlet & Sample mean & 180/180 & 0/180 & 92.8\\% & 20.5 \\\\",
+        "printed": [
+          180,
+          180,
+          0,
+          180,
+          92.8,
+          20.5
+        ],
+        "expected": [
+          180,
+          180,
+          0,
+          180,
+          92.8,
+          20.5
+        ],
+        "extra": true,
+        "match": true
+      }
+    ]
+  },
+  {
+    "label": "q2_f3_evidence",
+    "path": "Q2/F3/leaderboards/Q2_F3_COMPLETE_8_ENGINE_REFERENCE_EVIDENCE.csv",
+    "sha": "a11312ea091164e2855ba3b80fa571e4d6ac5eef",
+    "checks": [
+      {
+        "row": "GA & Selected classical & 0/108 & 0/108 & 0/108 & 0/108 \\\\",
+        "printed": [
+          0,
+          108,
+          0,
+          108,
+          0,
+          108,
+          0,
+          108
+        ],
+        "expected": [
+          0,
+          108,
+          0,
+          108,
+          0,
+          108,
+          0,
+          108
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "NSGA-II & Selected classical & 0/108 & 0/108 & 0/108 & 0/108 \\\\",
+        "printed": [
+          0,
+          108,
+          0,
+          108,
+          0,
+          108,
+          0,
+          108
+        ],
+        "expected": [
+          0,
+          108,
+          0,
+          108,
+          0,
+          108,
+          0,
+          108
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "DE & Selected classical & 0/108 & 0/108 & 0/108 & 0/108 \\\\",
+        "printed": [
+          0,
+          108,
+          0,
+          108,
+          0,
+          108,
+          0,
+          108
+        ],
+        "expected": [
+          0,
+          108,
+          0,
+          108,
+          0,
+          108,
+          0,
+          108
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Dirichlet & Selected classical & 0/108 & 0/108 & 0/108 & 0/108 \\\\",
+        "printed": [
+          0,
+          108,
+          0,
+          108,
+          0,
+          108,
+          0,
+          108
+        ],
+        "expected": [
+          0,
+          108,
+          0,
+          108,
+          0,
+          108,
+          0,
+          108
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "GA & Sample mean & 43/108 & 43/108 & 43/108 & 47/108 \\\\",
+        "printed": [
+          43,
+          108,
+          43,
+          108,
+          43,
+          108,
+          47,
+          108
+        ],
+        "expected": [
+          43,
+          108,
+          43,
+          108,
+          43,
+          108,
+          47,
+          108
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "NSGA-II & Sample mean & 43/108 & 43/108 & 43/108 & 47/108 \\\\",
+        "printed": [
+          43,
+          108,
+          43,
+          108,
+          43,
+          108,
+          47,
+          108
+        ],
+        "expected": [
+          43,
+          108,
+          43,
+          108,
+          43,
+          108,
+          47,
+          108
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "DE & Sample mean & 39/108 & 39/108 & 39/108 & 48/108 \\\\",
+        "printed": [
+          39,
+          108,
+          39,
+          108,
+          39,
+          108,
+          48,
+          108
+        ],
+        "expected": [
+          39,
+          108,
+          39,
+          108,
+          39,
+          108,
+          48,
+          108
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Dirichlet & Sample mean & 48/108 & 48/108 & 48/108 & 53/108 \\\\",
+        "printed": [
+          48,
+          108,
+          48,
+          108,
+          48,
+          108,
+          53,
+          108
+        ],
+        "expected": [
+          48,
+          108,
+          48,
+          108,
+          48,
+          108,
+          53,
+          108
+        ],
+        "extra": true,
+        "match": true
+      }
+    ]
+  },
+  {
+    "label": "q2_f3_candidate_extrema",
+    "path": "Q2/F3/leaderboards/Q2_F3_10_OVERALL_CANDIDATE_EXTREMA.csv",
+    "sha": "c3937390bd24babf74060efda8508980e299ff97",
+    "checks": [
+      {
+        "row": "Selected classical & Joint MSE--$Q_{.95}$ & 11/240 & 4 & \\texttt{weibull/n200/de/t00} \\\\",
+        "printed": [
+          11,
+          240,
+          4
+        ],
+        "expected": [
+          11,
+          240,
+          4
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Selected classical & MSE only & 3/240 & 2 & \\texttt{lognormal/n200/de/t01} \\\\",
+        "printed": [
+          3,
+          240,
+          2
+        ],
+        "expected": [
+          3,
+          240,
+          2
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Selected classical & $Q_{.95}$ only & 4/240 & 7 & \\texttt{exgaussian/n200/de/t01} \\\\",
+        "printed": [
+          4,
+          240,
+          7
+        ],
+        "expected": [
+          4,
+          240,
+          7
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Selected classical & Pareto nondominance & 224/240 & 1 & \\texttt{weibull/n200/de/t05} \\\\",
+        "printed": [
+          224,
+          240,
+          1
+        ],
+        "expected": [
+          224,
+          240,
+          1
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Selected classical & Largest joint pocket & 4/240 & 1 & \\texttt{weibull/n200/dirichlet/t08} \\\\",
+        "printed": [
+          4,
+          240,
+          1
+        ],
+        "expected": [],
+        "extra": true,
+        "match": false
+      },
+      {
+        "row": "Sample mean & Joint MSE--$Q_{.95}$ & 217/240 & 4 & \\texttt{normal/n1000/dirichlet/t00} \\\\",
+        "printed": [
+          217,
+          240,
+          4
+        ],
+        "expected": [
+          217,
+          240,
+          4
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Sample mean & MSE only & 5/240 & 1 & \\texttt{normal/n200/de/t06} \\\\",
+        "printed": [
+          5,
+          240,
+          1
+        ],
+        "expected": [
+          5,
+          240,
+          1
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Sample mean & $Q_{.95}$ only & 20/240 & 9 & \\texttt{invgauss/n200/de/t00} \\\\",
+        "printed": [
+          20,
+          240,
+          9
+        ],
+        "expected": [
+          20,
+          240,
+          9
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Sample mean & Pareto nondominance & 224/240 & 1 & \\texttt{weibull/n200/de/t05} \\\\",
+        "printed": [
+          224,
+          240,
+          1
+        ],
+        "expected": [
+          224,
+          240,
+          1
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Sample mean & Largest joint pocket & 27/240 & 44 & \\texttt{exgaussian/n200/dirichlet/t00} \\\\",
+        "printed": [
+          27,
+          240,
+          44
+        ],
+        "expected": [],
+        "extra": true,
+        "match": false
+      }
+    ]
+  },
+  {
+    "label": "q2_family_size",
+    "path": "Q2/F3/runs/44622921203/publication/Q2_F3_TABLE_FAMILY_SIZE_ENGINE.csv",
+    "sha": "a2a5ce2c3c48e09e099951750e0fd8852b39c7bf",
+    "checks": [
+      {
+        "row": "Normal & 200 & 0/240 & 0/240 & 0/240 & 0/240 & 196/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          196,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          196,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Normal & 1,000 & 0/240 & 0/240 & 0/240 & 0/240 & 203/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          203,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          203,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Normal & 3,000 & 0/240 & 0/240 & 0/240 & 0/240 & 206/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          206,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          206,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Lognormal & 200 & 0/240 & 0/240 & 0/240 & 0/240 & 170/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          170,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          170,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Lognormal & 1,000 & 0/240 & 0/240 & 0/240 & 0/240 & 151/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          151,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          151,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Lognormal & 3,000 & 0/240 & 0/240 & 0/240 & 0/240 & 138/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          138,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          138,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Weibull & 200 & 8/240 & 8/240 & 10/240 & 7/240 & 65/240 \\\\",
+        "printed": [
+          8,
+          240,
+          8,
+          240,
+          10,
+          240,
+          7,
+          240,
+          65,
+          240
+        ],
+        "expected": [
+          8,
+          240,
+          8,
+          240,
+          10,
+          240,
+          7,
+          240,
+          65,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Weibull & 1,000 & 4/240 & 4/240 & 4/240 & 1/240 & 57/240 \\\\",
+        "printed": [
+          4,
+          240,
+          4,
+          240,
+          4,
+          240,
+          1,
+          240,
+          57,
+          240
+        ],
+        "expected": [
+          4,
+          240,
+          4,
+          240,
+          4,
+          240,
+          1,
+          240,
+          57,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Weibull & 3,000 & 1/240 & 1/240 & 3/240 & 0/240 & 57/240 \\\\",
+        "printed": [
+          1,
+          240,
+          1,
+          240,
+          3,
+          240,
+          0,
+          240,
+          57,
+          240
+        ],
+        "expected": [
+          1,
+          240,
+          1,
+          240,
+          3,
+          240,
+          0,
+          240,
+          57,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Inverse Gaussian & 200 & 2/240 & 2/240 & 0/240 & 2/240 & 90/240 \\\\",
+        "printed": [
+          2,
+          240,
+          2,
+          240,
+          0,
+          240,
+          2,
+          240,
+          90,
+          240
+        ],
+        "expected": [
+          2,
+          240,
+          2,
+          240,
+          0,
+          240,
+          2,
+          240,
+          90,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Inverse Gaussian & 1,000 & 1/240 & 2/240 & 1/240 & 1/240 & 77/240 \\\\",
+        "printed": [
+          1,
+          240,
+          2,
+          240,
+          1,
+          240,
+          1,
+          240,
+          77,
+          240
+        ],
+        "expected": [
+          1,
+          240,
+          2,
+          240,
+          1,
+          240,
+          1,
+          240,
+          77,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Inverse Gaussian & 3,000 & 2/240 & 1/240 & 1/240 & 0/240 & 74/240 \\\\",
+        "printed": [
+          2,
+          240,
+          1,
+          240,
+          1,
+          240,
+          0,
+          240,
+          74,
+          240
+        ],
+        "expected": [
+          2,
+          240,
+          1,
+          240,
+          1,
+          240,
+          0,
+          240,
+          74,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Gaussian & 200 & 0/240 & 0/240 & 0/240 & 0/240 & 194/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          194,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          194,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Gaussian & 1,000 & 0/240 & 0/240 & 0/240 & 0/240 & 197/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          197,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          197,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Gaussian & 3,000 & 0/240 & 0/240 & 0/240 & 0/240 & 196/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          196,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          0,
+          240,
+          196,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Wald & 200 & 0/240 & 0/240 & 7/240 & 0/240 & 118/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          7,
+          240,
+          0,
+          240,
+          118,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          7,
+          240,
+          0,
+          240,
+          118,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Wald & 1,000 & 0/240 & 0/240 & 7/240 & 0/240 & 98/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          7,
+          240,
+          0,
+          240,
+          98,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          7,
+          240,
+          0,
+          240,
+          98,
+          240
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Wald & 3,000 & 0/240 & 0/240 & 7/240 & 2/240 & 92/240 \\\\",
+        "printed": [
+          0,
+          240,
+          0,
+          240,
+          7,
+          240,
+          2,
+          240,
+          92,
+          240
+        ],
+        "expected": [
+          0,
+          240,
+          0,
+          240,
+          7,
+          240,
+          2,
+          240,
+          92,
+          240
+        ],
+        "extra": true,
+        "match": true
+      }
+    ]
+  },
+  {
+    "label": "q3_directed_engine_matrix",
+    "path": "Q3/reframed_RQ3/RQ3_ORIGINAL_DIRECTED_SOURCE_DESTINATION_72.csv",
+    "sha": "9f6726986db8f6bffdfe70f8623c73e92bd77b41",
+    "checks": [
+      {
+        "row": "Normal & 0 & 0 & 16 & 11 & 0 & 6\\\\",
+        "printed": [
+          0,
+          0,
+          16,
+          11,
+          0,
+          6
+        ],
+        "expected": [
+          0,
+          0,
+          16,
+          11,
+          0,
+          6
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Lognormal & 0 & 0 & 28 & 18 & 0 & 8\\\\",
+        "printed": [
+          0,
+          0,
+          28,
+          18,
+          0,
+          8
+        ],
+        "expected": [
+          0,
+          0,
+          28,
+          18,
+          0,
+          8
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Weibull & 0 & 8 & 42 & 149 & 0 & 4\\\\",
+        "printed": [
+          0,
+          8,
+          42,
+          149,
+          0,
+          4
+        ],
+        "expected": [
+          0,
+          8,
+          42,
+          149,
+          0,
+          4
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Inv. Gauss & 0 & 0 & 21 & 9 & 0 & 1\\\\",
+        "printed": [
+          0,
+          0,
+          21,
+          9,
+          0,
+          1
+        ],
+        "expected": [
+          0,
+          0,
+          21,
+          9,
+          0,
+          1
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Gaussian & 0 & 0 & 17 & 16 & 0 & 8\\\\",
+        "printed": [
+          0,
+          0,
+          17,
+          16,
+          0,
+          8
+        ],
+        "expected": [
+          0,
+          0,
+          17,
+          16,
+          0,
+          8
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Wald & 0 & 1 & 24 & 21 & 0 & 22\\\\",
+        "printed": [
+          0,
+          1,
+          24,
+          21,
+          0,
+          22
+        ],
+        "expected": [
+          0,
+          1,
+          24,
+          21,
+          0,
+          22
+        ],
+        "extra": true,
+        "match": true
+      }
+    ]
+  },
+  {
+    "label": "q4_full_24_policies",
+    "path": "Q4/reframed_RQ4/RQ4_ORIGINAL_24_POLICY_SCOPE_AUDITED.csv",
+    "sha": "24d3810a75c1e7f4cb1e7bb3ca398441060de4de",
+    "checks": [
+      {
+        "row": "Primary & Cross-family & Classical & 600 & 591 (98.50\\%) & 591 (98.50\\%) & 238\\\\",
+        "printed": [
+          600,
+          591,
+          98.5,
+          591,
+          98.5,
+          238
+        ],
+        "expected": [
+          600,
+          591,
+          98.5,
+          591,
+          98.5,
+          238
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Primary & Cross-family & Mean & 600 & 40 (6.67\\%) & 40 (6.67\\%) & 238\\\\",
+        "printed": [
+          600,
+          40,
+          6.67,
+          40,
+          6.67,
+          238
+        ],
+        "expected": [
+          600,
+          40,
+          6.67,
+          40,
+          6.67,
+          238
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Primary & Neighbor & Classical & 720 & 667 (92.64\\%) & 669 (92.92\\%) & 101\\\\",
+        "printed": [
+          720,
+          667,
+          92.64,
+          669,
+          92.92,
+          101
+        ],
+        "expected": [
+          720,
+          667,
+          92.64,
+          669,
+          92.92,
+          101
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Primary & Neighbor & Mean & 720 & 74 (10.28\\%) & 74 (10.28\\%) & 101\\\\",
+        "printed": [
+          720,
+          74,
+          10.28,
+          74,
+          10.28,
+          101
+        ],
+        "expected": [
+          720,
+          74,
+          10.28,
+          74,
+          10.28,
+          101
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Primary & Within regime & Classical & 720 & 694 (96.39\\%) & 690 (95.83\\%) & 101\\\\",
+        "printed": [
+          720,
+          694,
+          96.39,
+          690,
+          95.83,
+          101
+        ],
+        "expected": [
+          720,
+          694,
+          96.39,
+          690,
+          95.83,
+          101
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Primary & Within regime & Mean & 720 & 161 (22.36\\%) & 161 (22.36\\%) & 101\\\\",
+        "printed": [
+          720,
+          161,
+          22.36,
+          161,
+          22.36,
+          101
+        ],
+        "expected": [
+          720,
+          161,
+          22.36,
+          161,
+          22.36,
+          101
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Destination-profile & Cross-family & Classical & 2,040 & 1661 (81.42\\%) & 1563 (76.62\\%) & 6\\\\",
+        "printed": [
+          2040,
+          1661,
+          81.42,
+          1563,
+          76.62,
+          6
+        ],
+        "expected": [
+          2040,
+          1661,
+          81.42,
+          1563,
+          76.62,
+          6
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Destination-profile & Cross-family & Mean & 2,040 & 200 (9.80\\%) & 200 (9.80\\%) & 6\\\\",
+        "printed": [
+          2040,
+          200,
+          9.8,
+          200,
+          9.8,
+          6
+        ],
+        "expected": [
+          2040,
+          200,
+          9.8,
+          200,
+          9.8,
+          6
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Destination-profile & Neighbor & Classical & 2,400 & 1279 (53.29\\%) & 1268 (52.83\\%) & 14\\\\",
+        "printed": [
+          2400,
+          1279,
+          53.29,
+          1268,
+          52.83,
+          14
+        ],
+        "expected": [
+          2400,
+          1279,
+          53.29,
+          1268,
+          52.83,
+          14
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Destination-profile & Neighbor & Mean & 2,400 & 74 (3.08\\%) & 74 (3.08\\%) & 14\\\\",
+        "printed": [
+          2400,
+          74,
+          3.08,
+          74,
+          3.08,
+          14
+        ],
+        "expected": [
+          2400,
+          74,
+          3.08,
+          74,
+          3.08,
+          14
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Destination-profile & Within regime & Classical & 3,000 & 2317 (77.23\\%) & 2314 (77.13\\%) & 6\\\\",
+        "printed": [
+          3000,
+          2317,
+          77.23,
+          2314,
+          77.13,
+          6
+        ],
+        "expected": [
+          3000,
+          2317,
+          77.23,
+          2314,
+          77.13,
+          6
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Destination-profile & Within regime & Mean & 3,000 & 241 (8.03\\%) & 241 (8.03\\%) & 6\\\\",
+        "printed": [
+          3000,
+          241,
+          8.03,
+          241,
+          8.03,
+          6
+        ],
+        "expected": [
+          3000,
+          241,
+          8.03,
+          241,
+          8.03,
+          6
+        ],
+        "extra": true,
+        "match": true
+      }
+    ]
+  },
+  {
+    "label": "q1_all_blocks",
+    "path": "R1/runs/44324757704/synthesis/table_RQ1_72_method_family_sample_integrated.csv",
+    "sha": "5d89df9fbfc0be0ceb57cee6cfdaf5e41e1bf997",
+    "checks": [
+      {
+        "row": "Normal & 200 & -10.21 & -8.70 & No \\\\",
+        "printed": [
+          -10.21,
+          -8.7
+        ],
+        "expected": [
+          -10.21,
+          -8.7
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Normal & 1000 & -13.18 & -11.19 & No \\\\",
+        "printed": [
+          -13.18,
+          -11.19
+        ],
+        "expected": [
+          -13.18,
+          -11.19
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Normal & 3000 & -12.32 & -10.55 & No \\\\",
+        "printed": [
+          -12.32,
+          -10.55
+        ],
+        "expected": [
+          -12.32,
+          -10.55
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Lognormal & 200 & 15.22 & 7.09 & Yes \\\\",
+        "printed": [
+          15.22,
+          7.09
+        ],
+        "expected": [
+          15.22,
+          7.09
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Lognormal & 1000 & 26.24 & 18.98 & Yes \\\\",
+        "printed": [
+          26.24,
+          18.98
+        ],
+        "expected": [
+          26.24,
+          18.98
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Lognormal & 3000 & 23.12 & 18.94 & Yes \\\\",
+        "printed": [
+          23.12,
+          18.94
+        ],
+        "expected": [
+          23.12,
+          18.94
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Weibull & 200 & 1.59 & 7.48 & Yes \\\\",
+        "printed": [
+          1.59,
+          7.48
+        ],
+        "expected": [
+          1.59,
+          7.48
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Weibull & 1000 & -0.31 & 2.00 & No \\\\",
+        "printed": [
+          -0.31,
+          2
+        ],
+        "expected": [
+          -0.31,
+          2
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Weibull & 3000 & 0.20 & -0.17 & No \\\\",
+        "printed": [
+          0.2,
+          -0.17
+        ],
+        "expected": [
+          0.2,
+          -0.17
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Inverse Gaussian & 200 & 11.45 & 12.59 & Yes \\\\",
+        "printed": [
+          11.45,
+          12.59
+        ],
+        "expected": [
+          11.45,
+          12.59
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Inverse Gaussian & 1000 & 12.14 & 12.42 & Yes \\\\",
+        "printed": [
+          12.14,
+          12.42
+        ],
+        "expected": [
+          12.14,
+          12.42
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Inverse Gaussian & 3000 & 12.00 & 12.02 & Yes \\\\",
+        "printed": [
+          12,
+          12.02
+        ],
+        "expected": [
+          12,
+          12.02
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Gaussian & 200 & 4.05 & 0.31 & Yes \\\\",
+        "printed": [
+          4.05,
+          0.31
+        ],
+        "expected": [
+          4.05,
+          0.31
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Gaussian & 1000 & 9.12 & 6.26 & Yes \\\\",
+        "printed": [
+          9.12,
+          6.26
+        ],
+        "expected": [
+          9.12,
+          6.26
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Gaussian & 3000 & 6.94 & 5.34 & Yes \\\\",
+        "printed": [
+          6.94,
+          5.34
+        ],
+        "expected": [
+          6.94,
+          5.34
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Wald & 200 & 2.06 & 2.15 & Yes \\\\",
+        "printed": [
+          2.06,
+          2.15
+        ],
+        "expected": [
+          2.06,
+          2.15
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Wald & 1000 & 2.75 & 2.87 & Yes \\\\",
+        "printed": [
+          2.75,
+          2.87
+        ],
+        "expected": [
+          2.75,
+          2.87
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "Ex Wald & 3000 & 2.99 & 3.08 & Yes \\\\",
+        "printed": [
+          2.99,
+          3.08
+        ],
+        "expected": [
+          2.99,
+          3.08
+        ],
+        "extra": true,
+        "match": true
+      }
+    ]
+  },
+  {
+    "label": "q1_q95_precision_sensitivity",
+    "path": "R1/reviewer_q95_2026-11-25/Q95_108_METHOD_PAIRS_SURROGATE_CONDITIONAL_PRECISION.csv",
+    "sha": "b916d5dc69b8cffedaa3a6627698ee23ca42081f",
+    "checks": [
+      {
+        "row": "Below 5\\% & 29 & 12 & 0\\\\",
+        "printed": [
+          29,
+          12,
+          0
+        ],
+        "expected": [
+          29,
+          12,
+          0
+        ],
+        "extra": true,
+        "match": true
+      },
+      {
+        "row": "At least 5\\% & 79 & 76 & 42\\\\",
+        "printed": [
+          79,
+          76,
+          42
+        ],
+        "expected": [
+          79,
+          76,
+          42
+        ],
+        "extra": true,
+        "match": true
+      }
+    ]
+  }
+]
