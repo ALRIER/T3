@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "68aaa6f9eca361c3496d3d5bc04852a0",
+  "parts": [
+    {
+      "bytes": 3603002,
+      "name": "part-00001.bin",
+      "sha256": "f626ef0b3c8cab9fcb883fc230f0a0d227a12ce8d1010f8d0a35d79d2fb140b4"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "f626ef0b3c8cab9fcb883fc230f0a0d227a12ce8d1010f8d0a35d79d2fb140b4",
+  "size_bytes": 3603002,
+  "source": {
+    "artifact_id": 14672563339,
+    "created_at": "2026-11-20T21:49:52Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14672563339",
+    "name": "q3-lite-mc-lognormal-p2-s49-n1000-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 3603002,
+    "source": "actions",
+    "stage": "montecarlo",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14672563339/zip"
+  },
+  "storage": "git-native"
+}
