@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "da7093992f325a9cf4a69251b95bb454",
+  "parts": [
+    {
+      "bytes": 3779707,
+      "name": "part-00001.bin",
+      "sha256": "ebd946eae4555c1f521e9c729eebd855c879b2c1af5c755593b5a9addf979f17"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "ebd946eae4555c1f521e9c729eebd855c879b2c1af5c755593b5a9addf979f17",
+  "size_bytes": 3779707,
+  "source": {
+    "artifact_id": 14675141115,
+    "created_at": "2026-11-20T22:16:00Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14675141115",
+    "name": "q3-lite-mc-exwald-p14-s48-n1000-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 3779707,
+    "source": "actions",
+    "stage": "montecarlo",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14675141115/zip"
+  },
+  "storage": "git-native"
+}
