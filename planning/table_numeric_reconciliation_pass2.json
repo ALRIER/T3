@@ -453,9 +453,13 @@
           240,
           1
         ],
-        "expected": [],
+        "expected": [
+          4,
+          240,
+          1
+        ],
         "extra": true,
-        "match": false
+        "match": true
       },
       {
         "row": "Sample mean & Joint MSE--$Q_{.95}$ & 217/240 & 4 & \\texttt{normal/n1000/dirichlet/t00} \\\\",
@@ -524,9 +528,13 @@
           240,
           44
         ],
-        "expected": [],
+        "expected": [
+          27,
+          240,
+          44
+        ],
         "extra": true,
-        "match": false
+        "match": true
       }
     ]
   },
