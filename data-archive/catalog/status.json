@@ -4,23 +4,23 @@
   "by_stage": {
     "discovery": {
       "archived": 257,
-      "expected_bytes": 152514064,
-      "total": 257
+      "expected_bytes": 158111531,
+      "total": 260
     },
     "heldout": {
       "archived": 421,
-      "expected_bytes": 5082770562,
-      "total": 421
+      "expected_bytes": 5083307166,
+      "total": 439
     },
     "misc": {
       "archived": 1432,
-      "expected_bytes": 159894075,
-      "total": 1432
+      "expected_bytes": 447792306,
+      "total": 1977
     },
     "montecarlo": {
       "archived": 1031,
-      "expected_bytes": 21604329858,
-      "total": 1031
+      "expected_bytes": 22933609048,
+      "total": 1320
     },
     "provenance": {
       "archived": 25,
@@ -38,11 +38,11 @@
       "total": 1035
     }
   },
-  "complete": true,
-  "expected_original_bytes": 45354058307,
+  "complete": false,
+  "expected_original_bytes": 46977369799,
   "expired_unarchived": 0,
   "failed_unarchived": 0,
-  "pending_sources": 0,
+  "pending_sources": 855,
   "scope": "sources in recorded inventory only",
-  "total_sources": 7994
+  "total_sources": 8849
 }
