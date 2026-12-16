@@ -1,0 +1,33 @@
+{
+  "stage": "2.1",
+  "status": "CLOSED_FOR_MIGRATION_PLANNING",
+  "decision": "Author explicitly accepts visual verification of remaining tables and figures and directs closure; independent numerical and binary provenance checks are not claimed complete.",
+  "automated_evidence": {
+    "tables_fully_reconciled": 15,
+    "tables_total": 42,
+    "numeric_rows_matched": 127,
+    "numeric_rows_checked": 129,
+    "figures_provenance_identified": 14,
+    "figures_total": 25,
+    "archives_verified": 6,
+    "runtime_smoke_pass_run": 49885241918,
+    "active_dependency_candidates": 211,
+    "retired_collector_excluded": 1,
+    "second_run_docker_auth_failure": 49898246986
+  },
+  "residuals": [
+    "Author acceptance replaces further visual reconciliation as a stage-entry requirement, not numerical source verification.",
+    "Remaining source lineage and exact historical package behavior are retained as limitations for reproducibility packaging.",
+    "Candidate selection is not blanket authorization to copy all files."
+  ],
+  "stage22": {
+    "status": "AUTHORIZED_TO_PROCEED",
+    "selection": "planning/stage22_candidate_selection.csv",
+    "rules": [
+      "Preserve canonical manuscript and figures",
+      "Select only necessary scientific evidence and executable dependencies",
+      "Exclude retired code and internal planning",
+      "Do not overwrite existing canonical assets with historical versions"
+    ]
+  }
+}
