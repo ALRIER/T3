@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "bbc8912c0573360e752474926adc7365",
+  "parts": [
+    {
+      "bytes": 18141,
+      "name": "part-00001.bin",
+      "sha256": "94cf2bc7460dc1308e6e175ced712dd63418c746f83bce4184f8ce3e57ba4c77"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "94cf2bc7460dc1308e6e175ced712dd63418c746f83bce4184f8ce3e57ba4c77",
+  "size_bytes": 18141,
+  "source": {
+    "artifact_id": 14673281083,
+    "created_at": "2026-11-20T21:48:35Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14673281083",
+    "name": "q3-lite-score-normal-p5-s44-n200-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 18141,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14673281083/zip"
+  },
+  "storage": "git-native"
+}
