@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "6921bf96157cd17a78f637379b35b943",
+  "parts": [
+    {
+      "bytes": 1485940,
+      "name": "part-00001.bin",
+      "sha256": "b22ef85957430a441a7d8f7003d44b5d332f43159aa1f0784edbaa84ce8da708"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "b22ef85957430a441a7d8f7003d44b5d332f43159aa1f0784edbaa84ce8da708",
+  "size_bytes": 1485940,
+  "source": {
+    "artifact_id": 14444058942,
+    "created_at": "2026-11-18T16:12:35Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:11:35Z",
+    "key": "actions-14444058942",
+    "name": "stage12-final-precision-lognormal-n200.zip",
+    "run_id": 44344323290,
+    "size_bytes": 1485940,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14444058942/zip"
+  },
+  "storage": "git-native"
+}

@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "a3486d4971eadafb6581af51e1285f4f",
+  "parts": [
+    {
+      "bytes": 2247362,
+      "name": "part-00001.bin",
+      "sha256": "1ed65d5dec9086f6020c2c4ef641fd7832e2c2b8b720a901b41df4f9a5dff98b"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "1ed65d5dec9086f6020c2c4ef641fd7832e2c2b8b720a901b41df4f9a5dff98b",
+  "size_bytes": 2247362,
+  "source": {
+    "artifact_id": 14445640343,
+    "created_at": "2026-11-18T16:06:01Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:04:54Z",
+    "key": "actions-14445640343",
+    "name": "r1-q1-stage12c-holdout-exwald-n1000.zip",
+    "run_id": 44343019150,
+    "size_bytes": 2247362,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14445640343/zip"
+  },
+  "storage": "git-native"
+}

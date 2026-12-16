@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "1c6ba52d573dd8a73fc1855d2a0eecf1",
+  "parts": [
+    {
+      "bytes": 1485940,
+      "name": "part-00001.bin",
+      "sha256": "4cb0513e6add43458039acfe8028c8b099f7f6c3ff97f808bf49ccbefc24c2f1"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "4cb0513e6add43458039acfe8028c8b099f7f6c3ff97f808bf49ccbefc24c2f1",
+  "size_bytes": 1485940,
+  "source": {
+    "artifact_id": 14444907609,
+    "created_at": "2026-11-18T16:12:35Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:11:35Z",
+    "key": "actions-14444907609",
+    "name": "stage12-final-precision-normal-n1000.zip",
+    "run_id": 44344323290,
+    "size_bytes": 1485940,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14444907609/zip"
+  },
+  "storage": "git-native"
+}

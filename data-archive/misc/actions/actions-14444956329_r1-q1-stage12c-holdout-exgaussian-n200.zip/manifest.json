@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "e4744209958908f07f11341d602841ad",
+  "parts": [
+    {
+      "bytes": 2242837,
+      "name": "part-00001.bin",
+      "sha256": "595833a884b900f1e7d1608fb1a51ae0f1ac5c376b67854e4e83faf6e8c862b7"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "595833a884b900f1e7d1608fb1a51ae0f1ac5c376b67854e4e83faf6e8c862b7",
+  "size_bytes": 2242837,
+  "source": {
+    "artifact_id": 14444956329,
+    "created_at": "2026-11-18T16:05:52Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:04:54Z",
+    "key": "actions-14444956329",
+    "name": "r1-q1-stage12c-holdout-exgaussian-n200.zip",
+    "run_id": 44343019150,
+    "size_bytes": 2242837,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14444956329/zip"
+  },
+  "storage": "git-native"
+}

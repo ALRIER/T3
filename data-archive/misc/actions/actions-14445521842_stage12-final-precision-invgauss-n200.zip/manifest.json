@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "9180c4e5549e850690d97b6f791ccbbe",
+  "parts": [
+    {
+      "bytes": 1486466,
+      "name": "part-00001.bin",
+      "sha256": "b475178c5bbbfcc2fe9803e8c68f42f8e7d750d7012ff25ff5c179a872316e14"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "b475178c5bbbfcc2fe9803e8c68f42f8e7d750d7012ff25ff5c179a872316e14",
+  "size_bytes": 1486466,
+  "source": {
+    "artifact_id": 14445521842,
+    "created_at": "2026-11-18T16:12:38Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:11:35Z",
+    "key": "actions-14445521842",
+    "name": "stage12-final-precision-invgauss-n200.zip",
+    "run_id": 44344323290,
+    "size_bytes": 1486466,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14445521842/zip"
+  },
+  "storage": "git-native"
+}

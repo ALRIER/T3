@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "43f3fca1b8607c95d38e23387baaac65",
+  "parts": [
+    {
+      "bytes": 2242377,
+      "name": "part-00001.bin",
+      "sha256": "279a6714d70c339b9243beb9d4a50f156c772353422776928fdc71c9a8313590"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "279a6714d70c339b9243beb9d4a50f156c772353422776928fdc71c9a8313590",
+  "size_bytes": 2242377,
+  "source": {
+    "artifact_id": 14445306177,
+    "created_at": "2026-11-18T16:05:56Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:04:54Z",
+    "key": "actions-14445306177",
+    "name": "r1-q1-stage12c-holdout-normal-n3000.zip",
+    "run_id": 44343019150,
+    "size_bytes": 2242377,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14445306177/zip"
+  },
+  "storage": "git-native"
+}

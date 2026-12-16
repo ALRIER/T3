@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "d5e40c1a324f38be24166c1e3b769f53",
+  "parts": [
+    {
+      "bytes": 1485845,
+      "name": "part-00001.bin",
+      "sha256": "c7441b3b0db8b5eeafc9d11d0fc4a12638bbc007d3792ddb52581a295f29bb91"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "c7441b3b0db8b5eeafc9d11d0fc4a12638bbc007d3792ddb52581a295f29bb91",
+  "size_bytes": 1485845,
+  "source": {
+    "artifact_id": 14444618184,
+    "created_at": "2026-11-18T16:12:40Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:11:35Z",
+    "key": "actions-14444618184",
+    "name": "stage12-final-precision-weibull-n200.zip",
+    "run_id": 44344323290,
+    "size_bytes": 1485845,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14444618184/zip"
+  },
+  "storage": "git-native"
+}

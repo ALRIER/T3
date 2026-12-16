@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "aeae71b0480f5b1d399c02e203749256",
+  "parts": [
+    {
+      "bytes": 2243915,
+      "name": "part-00001.bin",
+      "sha256": "83394acb6bcb382c14a7d2a0778359ab6042772ee4a6628fd8ed58f767908ad8"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "83394acb6bcb382c14a7d2a0778359ab6042772ee4a6628fd8ed58f767908ad8",
+  "size_bytes": 2243915,
+  "source": {
+    "artifact_id": 14444691876,
+    "created_at": "2026-11-18T16:05:52Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:04:54Z",
+    "key": "actions-14444691876",
+    "name": "r1-q1-stage12c-holdout-invgauss-n1000.zip",
+    "run_id": 44343019150,
+    "size_bytes": 2243915,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14444691876/zip"
+  },
+  "storage": "git-native"
+}

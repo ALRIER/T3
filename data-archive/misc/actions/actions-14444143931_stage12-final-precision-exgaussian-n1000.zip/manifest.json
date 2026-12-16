@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "711a47fbe7bc425d7a9b573440dee317",
+  "parts": [
+    {
+      "bytes": 1486124,
+      "name": "part-00001.bin",
+      "sha256": "3127684e3f18fc84f3adecf9b4c97979fd5a93c4875a17b15300f9ed931b2593"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "3127684e3f18fc84f3adecf9b4c97979fd5a93c4875a17b15300f9ed931b2593",
+  "size_bytes": 1486124,
+  "source": {
+    "artifact_id": 14444143931,
+    "created_at": "2026-11-18T16:12:42Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:11:35Z",
+    "key": "actions-14444143931",
+    "name": "stage12-final-precision-exgaussian-n1000.zip",
+    "run_id": 44344323290,
+    "size_bytes": 1486124,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14444143931/zip"
+  },
+  "storage": "git-native"
+}
