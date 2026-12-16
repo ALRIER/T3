@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "75cc6ab5fa9d7236e2aa296e4b04848f",
+  "parts": [
+    {
+      "bytes": 1296108,
+      "name": "part-00001.bin",
+      "sha256": "8d2d6ccdb135c7d0d37a4d22ee72bbd30660e3a306165062108d56a9cb8a9220"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "8d2d6ccdb135c7d0d37a4d22ee72bbd30660e3a306165062108d56a9cb8a9220",
+  "size_bytes": 1296108,
+  "source": {
+    "artifact_id": 14670093360,
+    "created_at": "2026-11-20T21:13:03Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:10:53Z",
+    "key": "actions-14670093360",
+    "name": "t3-b3-parametric-input-invgauss-n200-run44818000158.zip",
+    "run_id": 44818000158,
+    "size_bytes": 1296108,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14670093360/zip"
+  },
+  "storage": "git-native"
+}

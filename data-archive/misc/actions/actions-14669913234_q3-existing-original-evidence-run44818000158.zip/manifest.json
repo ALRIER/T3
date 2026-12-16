@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "49abc13212cee30a6b2b82875c0184a1",
+  "parts": [
+    {
+      "bytes": 30092,
+      "name": "part-00001.bin",
+      "sha256": "b5e59de243dfb49b3d84fd2177cc3ed018fcfe14df460ad0ba1967b8fc432572"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "b5e59de243dfb49b3d84fd2177cc3ed018fcfe14df460ad0ba1967b8fc432572",
+  "size_bytes": 30092,
+  "source": {
+    "artifact_id": 14669913234,
+    "created_at": "2026-11-20T21:11:36Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:10:53Z",
+    "key": "actions-14669913234",
+    "name": "q3-existing-original-evidence-run44818000158.zip",
+    "run_id": 44818000158,
+    "size_bytes": 30092,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14669913234/zip"
+  },
+  "storage": "git-native"
+}

@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "376a5cdc53c4b3ab6ee64045df0153e9",
+  "parts": [
+    {
+      "bytes": 17724171,
+      "name": "part-00001.bin",
+      "sha256": "4990892954fc6ac5acb5f03ddadcd266edee97868f64e7d9ca91bcfc1a58988f"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "4990892954fc6ac5acb5f03ddadcd266edee97868f64e7d9ca91bcfc1a58988f",
+  "size_bytes": 17724171,
+  "source": {
+    "artifact_id": 14670519702,
+    "created_at": "2026-11-20T21:27:02Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:10:53Z",
+    "key": "actions-14670519702",
+    "name": "t3-b3-parametric-mc-lognormal-p2-s46-n200-run44818000158-a1.zip",
+    "run_id": 44818000158,
+    "size_bytes": 17724171,
+    "source": "actions",
+    "stage": "montecarlo",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14670519702/zip"
+  },
+  "storage": "git-native"
+}

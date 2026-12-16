@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "c2564cb83cfb59fb43126a491f07351d",
+  "parts": [
+    {
+      "bytes": 1285815,
+      "name": "part-00001.bin",
+      "sha256": "c94c0601c2e1e377ad45c0964bf32ad86d1e722cae6846a620b00242c7a72f41"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "c94c0601c2e1e377ad45c0964bf32ad86d1e722cae6846a620b00242c7a72f41",
+  "size_bytes": 1285815,
+  "source": {
+    "artifact_id": 14669973550,
+    "created_at": "2026-11-20T21:12:41Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:10:53Z",
+    "key": "actions-14669973550",
+    "name": "t3-b3-parametric-input-lognormal-n200-run44818000158.zip",
+    "run_id": 44818000158,
+    "size_bytes": 1285815,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14669973550/zip"
+  },
+  "storage": "git-native"
+}

@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "58652e46c19555492950cb33573c0e9a",
+  "parts": [
+    {
+      "bytes": 1485909,
+      "name": "part-00001.bin",
+      "sha256": "7c4426febba8f42bd6879387fa4da54db1f9938eb8ff90c20baaed6ac7c33638"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "7c4426febba8f42bd6879387fa4da54db1f9938eb8ff90c20baaed6ac7c33638",
+  "size_bytes": 1485909,
+  "source": {
+    "artifact_id": 14445886046,
+    "created_at": "2026-11-18T16:12:50Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-16T16:11:35Z",
+    "key": "actions-14445886046",
+    "name": "stage12-final-precision-exgaussian-n3000.zip",
+    "run_id": 44344323290,
+    "size_bytes": 1485909,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14445886046/zip"
+  },
+  "storage": "git-native"
+}

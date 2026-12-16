@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "f0c0ced4c085585c4f49d10c38a21362",
+  "parts": [
+    {
+      "bytes": 1330457,
+      "name": "part-00001.bin",
+      "sha256": "843e9dbb4faae1b7f1509afedf193f9c625115b7185b7731c19a9d1a6528ad86"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "843e9dbb4faae1b7f1509afedf193f9c625115b7185b7731c19a9d1a6528ad86",
+  "size_bytes": 1330457,
+  "source": {
+    "artifact_id": 14670277617,
+    "created_at": "2026-11-20T21:13:14Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:10:53Z",
+    "key": "actions-14670277617",
+    "name": "t3-b3-parametric-input-weibull-n3000-run44818000158.zip",
+    "run_id": 44818000158,
+    "size_bytes": 1330457,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14670277617/zip"
+  },
+  "storage": "git-native"
+}
