@@ -1,0 +1,338 @@
+[
+  {
+    "label": "q1_calibration",
+    "path": "R1/runs/44344323290/synthesis/Q1_STAGE12_FINAL_independent_FWER_FDR_CI_validation.csv",
+    "sha": "b982e9ee6b7489cc5875bce4fac7891369378a06",
+    "checks": [
+      {
+        "row": "Original $t_9$ with Holm & 22.80 & 6.08\\\\",
+        "printed": [
+          22.8,
+          6.08
+        ],
+        "expected": [
+          22.8,
+          6.08
+        ],
+        "match": true
+      },
+      {
+        "row": "Empirically calibrated Holm & \\textbf{2.98} & \\textbf{1.56}\\\\",
+        "printed": [
+          2.98,
+          1.56
+        ],
+        "expected": [
+          2.98,
+          1.56
+        ],
+        "match": true
+      },
+      {
+        "row": "Conservative global minimum-$p$ & \\textbf{4.13} & \\textbf{0.17}\\\\",
+        "printed": [
+          4.13,
+          0.17
+        ],
+        "expected": [
+          4.13,
+          0.17
+        ],
+        "match": true
+      }
+    ]
+  },
+  {
+    "label": "q2_mechanism_CI_summary",
+    "path": "Q2/F3/leaderboards/Q2_F3_COMPLETE_8_ENGINE_REFERENCE_EVIDENCE.csv",
+    "sha": "a11312ea091164e2855ba3b80fa571e4d6ac5eef",
+    "checks": [
+      {
+        "row": "GA & 0/108 & 0/108 & 43/108 & 43/108\\\\",
+        "printed": [
+          0,
+          108,
+          0,
+          108,
+          43,
+          108,
+          43,
+          108
+        ],
+        "expected": [
+          0,
+          108,
+          0,
+          108,
+          43,
+          108,
+          43,
+          108
+        ],
+        "match": true
+      },
+      {
+        "row": "NSGA-II & 0/108 & 0/108 & 43/108 & 43/108\\\\",
+        "printed": [
+          0,
+          108,
+          0,
+          108,
+          43,
+          108,
+          43,
+          108
+        ],
+        "expected": [
+          0,
+          108,
+          0,
+          108,
+          43,
+          108,
+          43,
+          108
+        ],
+        "match": true
+      },
+      {
+        "row": "DE & 0/108 & 0/108 & 39/108 & 39/108\\\\",
+        "printed": [
+          0,
+          108,
+          0,
+          108,
+          39,
+          108,
+          39,
+          108
+        ],
+        "expected": [
+          0,
+          108,
+          0,
+          108,
+          39,
+          108,
+          39,
+          108
+        ],
+        "match": true
+      },
+      {
+        "row": "Dirichlet & 0/108 & 0/108 & 48/108 & 48/108\\\\",
+        "printed": [
+          0,
+          108,
+          0,
+          108,
+          48,
+          108,
+          48,
+          108
+        ],
+        "expected": [
+          0,
+          108,
+          0,
+          108,
+          48,
+          108,
+          48,
+          108
+        ],
+        "match": true
+      }
+    ]
+  },
+  {
+    "label": "q1_q2_resolution_bridge",
+    "sources": [
+      {
+        "path": "R1/runs/44324757704/synthesis/table_RQ1_four_method_scientific_summary.csv",
+        "sha": "389b639cc76c2f3782460d503bee5353e516f091"
+      },
+      {
+        "path": "Q2/F3/runs/44622921203/publication/Q2_F3_TABLE_FOUR_ENGINE_FULL_TAXONOMY.csv",
+        "sha": "e007ce905e0be8ce7ec1303f5f51a77efdb74f35"
+      }
+    ],
+    "checks": [
+      {
+        "row": "Q1: direct engine Pareto ranking & Other three search engines & 18/18 & Family--size aggregate two-loss nondominance\\\\",
+        "printed": [
+          18,
+          18
+        ],
+        "expected": [
+          18,
+          18
+        ],
+        "match": true
+      },
+      {
+        "row": "Q1: joint loss reductions & Frozen deterministic convex-MSE control & 13/18 & Family--size aggregate two-loss improvements\\\\",
+        "printed": [
+          13,
+          18
+        ],
+        "expected": [
+          13,
+          18
+        ],
+        "match": true
+      },
+      {
+        "row": "Q2: within-family joint wins & Discovery-selected strong classical estimator & 40/4,320 & Descriptive observed contaminated regime summaries\\\\",
+        "printed": [
+          40,
+          4320
+        ],
+        "expected": [
+          40,
+          4320
+        ],
+        "match": true
+      },
+      {
+        "row": "Q2: within-family joint wins & Ordinary sample mean & 2,379/4,320 & The same regimes under a weaker or different reference policy\\\\",
+        "printed": [
+          2379,
+          4320
+        ],
+        "expected": [
+          2379,
+          4320
+        ],
+        "match": true
+      }
+    ]
+  },
+  {
+    "label": "scenario_allocation",
+    "path": "config/T2_V3_B3_prospective_321_grid.csv",
+    "sha": "fa2bb1e2f8a80180b5f46e48eea35abbfdc671bc",
+    "checks": [
+      {
+        "row": "Clean reference & 1 & Discovery support & Benchmark uncontaminated estimation.\\\\",
+        "printed": [
+          1
+        ],
+        "expected": [
+          1
+        ],
+        "match": true
+      },
+      {
+        "row": "Upper tail & 40 & Discovery support & Upward asymmetric contamination.\\\\",
+        "printed": [
+          40
+        ],
+        "expected": [
+          40
+        ],
+        "match": true
+      },
+      {
+        "row": "Lower tail & 40 & Discovery support & Downward asymmetric contamination.\\\\",
+        "printed": [
+          40
+        ],
+        "expected": [
+          40
+        ],
+        "match": true
+      },
+      {
+        "row": "Symmetric $t$ & 40 & Discovery support & Two-sided heavy disturbances.\\\\",
+        "printed": [
+          40
+        ],
+        "expected": [
+          40
+        ],
+        "match": true
+      },
+      {
+        "row": "Point mass & 40 & Discovery support & Concentrated identical replacements.\\\\",
+        "printed": [
+          40
+        ],
+        "expected": [
+          40
+        ],
+        "match": true
+      },
+      {
+        "row": "Clustered upper tail & 40 & Discovery support & Adjacent blocks of upward contamination.\\\\",
+        "printed": [
+          40
+        ],
+        "expected": [
+          40
+        ],
+        "match": true
+      },
+      {
+        "row": "Clustered symmetric & 40 & Discovery support & Adjacent blocks of two-sided contamination.\\\\",
+        "printed": [
+          40
+        ],
+        "expected": [
+          40
+        ],
+        "match": true
+      },
+      {
+        "row": "Near bimodal & 40 & Reserved Stress & Transfer to a withheld mixture mechanism.\\\\",
+        "printed": [
+          40
+        ],
+        "expected": [
+          40
+        ],
+        "match": true
+      },
+      {
+        "row": "Far bimodal & 40 & Reserved Stress & Transfer to a more separated withheld mixture.\\\\",
+        "printed": [
+          40
+        ],
+        "expected": [
+          40
+        ],
+        "match": true
+      },
+      {
+        "row": "Support total & 241 & Development and fresh Held Out & Clean scenario plus six supported mechanisms.\\\\",
+        "printed": [
+          241
+        ],
+        "expected": [
+          241
+        ],
+        "match": true
+      },
+      {
+        "row": "Reserved total & 80 & Original Stress & Both bimodal mechanisms withheld during original Discovery.\\\\",
+        "printed": [
+          80
+        ],
+        "expected": [
+          80
+        ],
+        "match": true
+      },
+      {
+        "row": "Catalogue total & 321 & Across declared stages & Six families, three sample sizes and 500 replicates are separate dimensions.\\\\",
+        "printed": [
+          321
+        ],
+        "expected": [
+          321
+        ],
+        "match": true
+      }
+    ]
+  }
+]
