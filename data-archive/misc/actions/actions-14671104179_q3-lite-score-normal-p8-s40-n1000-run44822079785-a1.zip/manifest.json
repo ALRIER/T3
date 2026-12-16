@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "487f876174764dc5e3af243f551bd11d",
+  "parts": [
+    {
+      "bytes": 18028,
+      "name": "part-00001.bin",
+      "sha256": "dfd5c077e66f598fb4929a6caf7858af14eb2ece8b76b232824967e0478880ec"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "dfd5c077e66f598fb4929a6caf7858af14eb2ece8b76b232824967e0478880ec",
+  "size_bytes": 18028,
+  "source": {
+    "artifact_id": 14671104179,
+    "created_at": "2026-11-20T21:49:01Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14671104179",
+    "name": "q3-lite-score-normal-p8-s40-n1000-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 18028,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14671104179/zip"
+  },
+  "storage": "git-native"
+}

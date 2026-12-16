@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "9a9822bf19cb9f12bb800658eca55d36",
+  "parts": [
+    {
+      "bytes": 1298533,
+      "name": "part-00001.bin",
+      "sha256": "9e182915e4ee62e912a39d86e920dac2740c63d8035d3debed06461ed94be342"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "9e182915e4ee62e912a39d86e920dac2740c63d8035d3debed06461ed94be342",
+  "size_bytes": 1298533,
+  "source": {
+    "artifact_id": 14671739853,
+    "created_at": "2026-11-20T21:40:34Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14671739853",
+    "name": "t3-b3-parametric-input-exwald-n3000-run44822079785.zip",
+    "run_id": 44822079785,
+    "size_bytes": 1298533,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14671739853/zip"
+  },
+  "storage": "git-native"
+}

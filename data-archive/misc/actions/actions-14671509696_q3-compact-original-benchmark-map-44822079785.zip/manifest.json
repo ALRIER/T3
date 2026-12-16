@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "b63c34d273c04661a6a682e62b861dfa",
+  "parts": [
+    {
+      "bytes": 140210,
+      "name": "part-00001.bin",
+      "sha256": "ceaabc96bf77d69c1ffc621e05775c62bfb003402d88d6bc94389574c702ffcf"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "ceaabc96bf77d69c1ffc621e05775c62bfb003402d88d6bc94389574c702ffcf",
+  "size_bytes": 140210,
+  "source": {
+    "artifact_id": 14671509696,
+    "created_at": "2026-11-20T21:39:11Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14671509696",
+    "name": "q3-compact-original-benchmark-map-44822079785.zip",
+    "run_id": 44822079785,
+    "size_bytes": 140210,
+    "source": "actions",
+    "stage": "misc",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14671509696/zip"
+  },
+  "storage": "git-native"
+}

@@ -1,0 +1,29 @@
+{
+  "chunk_size": 33554432,
+  "complete": true,
+  "md5": "33087ff54713e04f327df37a3bb6b128",
+  "parts": [
+    {
+      "bytes": 3579107,
+      "name": "part-00001.bin",
+      "sha256": "12a93d248b855c4716d5a4b31af00da309457e8ef7b3fbb24e805698e49c4868"
+    }
+  ],
+  "schema_version": 1,
+  "sha256": "12a93d248b855c4716d5a4b31af00da309457e8ef7b3fbb24e805698e49c4868",
+  "size_bytes": 3579107,
+  "source": {
+    "artifact_id": 14671859506,
+    "created_at": "2026-11-20T21:44:48Z",
+    "expired_at_inventory": false,
+    "expires_at": "2027-02-18T21:38:14Z",
+    "key": "actions-14671859506",
+    "name": "q3-lite-mc-normal-p2-s43-n1000-run44822079785-a1.zip",
+    "run_id": 44822079785,
+    "size_bytes": 3579107,
+    "source": "actions",
+    "stage": "montecarlo",
+    "url": "https://api.github.com/repos/ALRIER/T3/actions/artifacts/14671859506/zip"
+  },
+  "storage": "git-native"
+}
