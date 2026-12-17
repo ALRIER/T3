@@ -1,0 +1,821 @@
+[
+  {
+    "path": "planning/recovered_stress/actions-13168074167_t3-b3-pairwise-global-stress-run41499856950/frozen_own_benchmark_map.csv",
+    "sha256": "33d32cc18750dee086e87aacbf3b5cda7beb0fa5bb7560d9cbdb3c7ab4aa7b02",
+    "archive": "data-archive/stress/actions/actions-13168074167_t3-b3-pairwise-global-stress-run41499856950.zip/manifest.json",
+    "member": "frozen_own_benchmark_map.csv",
+    "bytes": 89376
+  },
+  {
+    "path": "planning/recovered_stress/actions-13168074167_t3-b3-pairwise-global-stress-run41499856950/input_manifest.csv",
+    "sha256": "a971ef8f9a57b32d9c61b75f95a3f437e32e884b0ecce09ff2f965a3264cfbb0",
+    "archive": "data-archive/stress/actions/actions-13168074167_t3-b3-pairwise-global-stress-run41499856950.zip/manifest.json",
+    "member": "input_manifest.csv",
+    "bytes": 2074
+  },
+  {
+    "path": "planning/recovered_stress/actions-13168074167_t3-b3-pairwise-global-stress-run41499856950/panel_manifest.csv",
+    "sha256": "c5d3ebd54577b6c19cc95a1caa3c6ec85139c9627c9b19f6f4dd97039f004bde",
+    "archive": "data-archive/stress/actions/actions-13168074167_t3-b3-pairwise-global-stress-run41499856950.zip/manifest.json",
+    "member": "panel_manifest.csv",
+    "bytes": 479
+  },
+  {
+    "path": "planning/recovered_stress/actions-13170058489_t3-b3-pairwise-global-stress-run41502648179/frozen_own_benchmark_map.csv",
+    "sha256": "33d32cc18750dee086e87aacbf3b5cda7beb0fa5bb7560d9cbdb3c7ab4aa7b02",
+    "archive": "data-archive/stress/actions/actions-13170058489_t3-b3-pairwise-global-stress-run41502648179.zip/manifest.json",
+    "member": "frozen_own_benchmark_map.csv",
+    "bytes": 89376
+  },
+  {
+    "path": "planning/recovered_stress/actions-13170058489_t3-b3-pairwise-global-stress-run41502648179/input_manifest.csv",
+    "sha256": "04216abccfd0054c0c61300dc94f4d65edddcadbf69da01c6328b7589a23054a",
+    "archive": "data-archive/stress/actions/actions-13170058489_t3-b3-pairwise-global-stress-run41502648179.zip/manifest.json",
+    "member": "input_manifest.csv",
+    "bytes": 2074
+  },
+  {
+    "path": "planning/recovered_stress/actions-13170058489_t3-b3-pairwise-global-stress-run41502648179/panel_manifest.csv",
+    "sha256": "5937f895a584f9029bae2ddc732a4cb1508c21a96a244235965cfb9d89824b56",
+    "archive": "data-archive/stress/actions/actions-13170058489_t3-b3-pairwise-global-stress-run41502648179.zip/manifest.json",
+    "member": "panel_manifest.csv",
+    "bytes": 479
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exgaussian-n1000/metrics_global_bh.csv.gz",
+    "sha256": "08f8a23b470bd31569fbf7f1e11e142906a643a63bc841c3b8c8ea8adf534e0d",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exgaussian-n1000/metrics_global_bh.csv.gz",
+    "bytes": 6241450
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exgaussian-n200/metrics_global_bh.csv.gz",
+    "sha256": "4abd869d105090806908635edbfd8d85bb47f307e4495fd7f15c103c9fbc3aa2",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exgaussian-n200/metrics_global_bh.csv.gz",
+    "bytes": 6298031
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exgaussian-n1000/winner_taxonomy.csv.gz",
+    "sha256": "6c5b493c950929e8195925ad02727d59bf61b9e3bd218876db8aab99f0eec9d9",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exgaussian-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2896378
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exgaussian-n200/winner_taxonomy.csv.gz",
+    "sha256": "05790ea662903de66ff5f67492a8d011a4b5c584cd1a6a2c28c8f657bc3b302e",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exgaussian-n200/winner_taxonomy.csv.gz",
+    "bytes": 2930668
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exgaussian-n3000/metrics_global_bh.csv.gz",
+    "sha256": "b839b5be734027466a5b7317dfc399d07e4c4f59d30dc90dd926d01db6b5b29e",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exgaussian-n3000/metrics_global_bh.csv.gz",
+    "bytes": 6178005
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exgaussian-n3000/winner_taxonomy.csv.gz",
+    "sha256": "ea01f3376a273d7f7c6c4de55ea3149642b321d1a66f7bc31fe6fd4e0e175b1f",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exgaussian-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2863552
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exwald-n1000/metrics_global_bh.csv.gz",
+    "sha256": "7d1b961744954f7838a8d65f88a9eeaaca31d7074861d2c4c05ad414573e5ba6",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exwald-n1000/metrics_global_bh.csv.gz",
+    "bytes": 5734861
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exwald-n1000/winner_taxonomy.csv.gz",
+    "sha256": "de3178f4c8221348084e110a5dbae5f621556b40a421eb6f6b63c56636fc7bfa",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exwald-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2738320
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exwald-n200/metrics_global_bh.csv.gz",
+    "sha256": "9037ec75a13d9e52c49747cbb8136cda6776330e5098aa4e84000a81762f79f2",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exwald-n200/metrics_global_bh.csv.gz",
+    "bytes": 5865616
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exwald-n200/winner_taxonomy.csv.gz",
+    "sha256": "8f6f185d49ae8f54ee75ff282d397ce8c9b0d1657635596fd47e8009f9bab835",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exwald-n200/winner_taxonomy.csv.gz",
+    "bytes": 2771429
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exwald-n3000/metrics_global_bh.csv.gz",
+    "sha256": "ca172701203de782053fee512e33b87c028a23b20706b35b6a350f0df4321c2d",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exwald-n3000/metrics_global_bh.csv.gz",
+    "bytes": 5649242
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/exwald-n3000/winner_taxonomy.csv.gz",
+    "sha256": "6a67197ad4f55c1fae255c8d73fe205805485836f58408098363b9e5b5937960",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "exwald-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2705993
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/invgauss-n1000/metrics_global_bh.csv.gz",
+    "sha256": "62d8c515082115f29daefc701b9cc5d8beb872ecbe1c073a0d4775fbbd1498eb",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "invgauss-n1000/metrics_global_bh.csv.gz",
+    "bytes": 5682941
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/invgauss-n1000/winner_taxonomy.csv.gz",
+    "sha256": "04b960f6d8f59e83dc4a612863d348e1f12dd62b1b239ea8e6fc59475bab28bf",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "invgauss-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2698210
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/invgauss-n200/metrics_global_bh.csv.gz",
+    "sha256": "338f0b03ba52faac87cc2af3ac14fcbc067b63c80119cb2b070415745b842fb4",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "invgauss-n200/metrics_global_bh.csv.gz",
+    "bytes": 5830029
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/invgauss-n3000/winner_taxonomy.csv.gz",
+    "sha256": "384d7e50c6a7a590c578671ade267863cd83135a5f9b3883800475e50f438155",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "invgauss-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2673944
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/lognormal-n1000/metrics_global_bh.csv.gz",
+    "sha256": "5300bc1d0efd2197950cec7450f7ef30f2c372eb25f4eb63613865259df11dfb",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "lognormal-n1000/metrics_global_bh.csv.gz",
+    "bytes": 5968855
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/invgauss-n200/winner_taxonomy.csv.gz",
+    "sha256": "b0e6ad3369fa68230307ae6666eb661214d7a950272b82e8bdfb789ebdd998af",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "invgauss-n200/winner_taxonomy.csv.gz",
+    "bytes": 2740472
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/invgauss-n3000/metrics_global_bh.csv.gz",
+    "sha256": "9b515257005400762d3c41dd5b6945db4c2334e8b6adc59e46536be429c80e88",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "invgauss-n3000/metrics_global_bh.csv.gz",
+    "bytes": 5584264
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/lognormal-n1000/winner_taxonomy.csv.gz",
+    "sha256": "04a1607dbf3e11cc39c299ea99ce1094051aded14396a930935a2f6a20e1fc28",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "lognormal-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2794255
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/lognormal-n200/metrics_global_bh.csv.gz",
+    "sha256": "e62425ce9387b0ee4c6e0630da6d0cb401306e7835e6669d4df4013a1fe40868",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "lognormal-n200/metrics_global_bh.csv.gz",
+    "bytes": 6112321
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/lognormal-n200/winner_taxonomy.csv.gz",
+    "sha256": "4b95bdd1cfae2ed2b310b1dc3aeed7db7a8e35122cff4bcd9a25079188b1ea57",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "lognormal-n200/winner_taxonomy.csv.gz",
+    "bytes": 2841826
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/lognormal-n3000/metrics_global_bh.csv.gz",
+    "sha256": "3b940404aecf2178d1b6c686bddcca963a754c7c4fb7041c5ea0f5c7f7598be1",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "lognormal-n3000/metrics_global_bh.csv.gz",
+    "bytes": 5874610
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/lognormal-n3000/winner_taxonomy.csv.gz",
+    "sha256": "4c4527ced494bbf586ff0f556b1f3937a9d5a2b4d51a7d9c5ec6cdb09a33c93b",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "lognormal-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2761158
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/normal-n1000/metrics_global_bh.csv.gz",
+    "sha256": "14ac96afe9c31e25262f0dfa26ad72a872a9acc937f5687d2d2634d86027eb28",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "normal-n1000/metrics_global_bh.csv.gz",
+    "bytes": 6281120
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/normal-n1000/winner_taxonomy.csv.gz",
+    "sha256": "cc6cb364350a6d86650c827a27ef6778b2be4bc762446523d37aeed0d2c87f74",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "normal-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2915062
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/normal-n200/metrics_global_bh.csv.gz",
+    "sha256": "c12b5bca64ea699a4433975b2c98a86ab24c87387987d5e5237ce485069584ec",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "normal-n200/metrics_global_bh.csv.gz",
+    "bytes": 6282716
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/normal-n200/winner_taxonomy.csv.gz",
+    "sha256": "27127f2527d21fcfbdf971003b119f48cc84bb786ffcc73031d5e07f26f965ee",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "normal-n200/winner_taxonomy.csv.gz",
+    "bytes": 2927772
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/normal-n3000/metrics_global_bh.csv.gz",
+    "sha256": "525dbed704488fdf5a078dc705ce49e0edc63b161d8b43d863b0542fc496a5ce",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "normal-n3000/metrics_global_bh.csv.gz",
+    "bytes": 6310084
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/normal-n3000/winner_taxonomy.csv.gz",
+    "sha256": "98f32bdf0e2d7f74162d7c9c6846d23534b3212abb0af48807ca6fb50e5da227",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "normal-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2923480
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/tier_summary.csv",
+    "sha256": "15565377d5d1b76beb65d7127d87a9558c08a3d004f7576b8128146274100db3",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "tier_summary.csv",
+    "bytes": 1173
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/weibull-n1000/metrics_global_bh.csv.gz",
+    "sha256": "57c1876f800ab7d341bde1e8003e850058f395f9c13a657f14d09e4eacf20c84",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "weibull-n1000/metrics_global_bh.csv.gz",
+    "bytes": 5508803
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/weibull-n200/metrics_global_bh.csv.gz",
+    "sha256": "ac8ff53b1a41ee24eb618640c348cb9fca848e8aee5280666cac849a79f472b4",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "weibull-n200/metrics_global_bh.csv.gz",
+    "bytes": 5595170
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/weibull-n1000/winner_taxonomy.csv.gz",
+    "sha256": "88b071b26f68840f422dfbd9846fe125fac431248305707bc6721901a600b7fe",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "weibull-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2656851
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/weibull-n200/winner_taxonomy.csv.gz",
+    "sha256": "ca58e049a0d9ea2c425602f321d81afb0e00b8da0cad8fa2691ee5a9ca1b3dde",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "weibull-n200/winner_taxonomy.csv.gz",
+    "bytes": 2655419
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/weibull-n3000/metrics_global_bh.csv.gz",
+    "sha256": "7867c1fa35a9ae2b8bc3a481867cca0d85466265df33b1c57f28f64f55a64d96",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "weibull-n3000/metrics_global_bh.csv.gz",
+    "bytes": 5482062
+  },
+  {
+    "path": "planning/recovered_stress/actions-13432855386_stress-v2-original-global-run42062234485/weibull-n3000/winner_taxonomy.csv.gz",
+    "sha256": "c275473dd344b69777b70713d584bd3edcd4ce8013766aa0d52b2a84e6749941",
+    "archive": "data-archive/stress/actions/actions-13432855386_stress-v2-original-global-run42062234485.zip/manifest.json",
+    "member": "weibull-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2663140
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exgaussian-n1000/metrics_global_bh.csv.gz",
+    "sha256": "5f083021385189db09d43c0a66e6809e477fccce44c9e8f31347686be8701f56",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n1000/metrics_global_bh.csv.gz",
+    "bytes": 6096233
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exgaussian-n1000/winner_taxonomy.csv.gz",
+    "sha256": "16a791f465297073ae50a7ed2f9a9e58817a7bc6b194b02e77c8352165af299e",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2808334
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exgaussian-n200/metrics_global_bh.csv.gz",
+    "sha256": "866c15eeae9641dcd20449dc213c617d4c4a07f0a8a435541846eb8381b58f5a",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n200/metrics_global_bh.csv.gz",
+    "bytes": 6234754
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exgaussian-n200/winner_taxonomy.csv.gz",
+    "sha256": "2429d67e76f169bebf3a8f96494aafbe9241b9dd3993f7834f5775a340cd7728",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n200/winner_taxonomy.csv.gz",
+    "bytes": 2913491
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exgaussian-n3000/metrics_global_bh.csv.gz",
+    "sha256": "10db84b11b73651e1388668c3ca8a7a68aa8f31fa2753eefdec7875ff3b106f8",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n3000/metrics_global_bh.csv.gz",
+    "bytes": 6048989
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exgaussian-n3000/winner_taxonomy.csv.gz",
+    "sha256": "b02453915cb4b9efe5987ab60f1959723682b4850385cc89f3a11b55aa0bb3ef",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2803390
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exwald-n1000/metrics_global_bh.csv.gz",
+    "sha256": "fa6e7033c7561791bd487b2fda70c72a248ba11c2f006b99b6e02a083f66d460",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n1000/metrics_global_bh.csv.gz",
+    "bytes": 5878426
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exwald-n1000/winner_taxonomy.csv.gz",
+    "sha256": "1b61872a50bfbf3b374ccb147437d98366e9e147dd51ed671affc2de0f58e464",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2759667
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exwald-n200/metrics_global_bh.csv.gz",
+    "sha256": "744152d5c11aaac3bb29a082991c1441d1abf672993d3bcb7194c095460431a3",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n200/metrics_global_bh.csv.gz",
+    "bytes": 5995878
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exwald-n200/winner_taxonomy.csv.gz",
+    "sha256": "e148d767db10862a513018ec736fad8ac2cacdd1163487380b0c36a5ece7994b",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n200/winner_taxonomy.csv.gz",
+    "bytes": 2802667
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exwald-n3000/metrics_global_bh.csv.gz",
+    "sha256": "c79d8796dec6306d47f69f1b75d60733ae7afdc8ab8a24e4e5f04e71020e51d3",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n3000/metrics_global_bh.csv.gz",
+    "bytes": 5841489
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/exwald-n3000/winner_taxonomy.csv.gz",
+    "sha256": "cc2a54497c076541b805eb1b465bb0f493c9fcf4835c5b39f9ae7859d619b23b",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2725729
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/invgauss-n1000/metrics_global_bh.csv.gz",
+    "sha256": "3b396c449bccae2df29dc4294883853a270fbd1a349ec4bf168c4265c3b1a75a",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n1000/metrics_global_bh.csv.gz",
+    "bytes": 5958589
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/invgauss-n1000/winner_taxonomy.csv.gz",
+    "sha256": "4d4edf212352200ee9ad5253414f9de79186d4667406a238a7536b6048314b3c",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2745786
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/invgauss-n200/metrics_global_bh.csv.gz",
+    "sha256": "0eb1a81acb866e2a92be02b0b25376f399f917188d9636a725a2d7231afdd03f",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n200/metrics_global_bh.csv.gz",
+    "bytes": 6050174
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/invgauss-n200/winner_taxonomy.csv.gz",
+    "sha256": "310794405f1f58a3d860c948b7b7b735d2227563411c1de645f6048da89d74fe",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n200/winner_taxonomy.csv.gz",
+    "bytes": 2799154
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/invgauss-n3000/metrics_global_bh.csv.gz",
+    "sha256": "b18858581ebaed8432a9140360ed2e96bc1189302ca77db32cea6f4df0eab45c",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n3000/metrics_global_bh.csv.gz",
+    "bytes": 5849353
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/invgauss-n3000/winner_taxonomy.csv.gz",
+    "sha256": "386ee74fce6d9dcf267372660c571bbbebbe719dd8f31d2f402111c2c79427e8",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2705068
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/lognormal-n1000/metrics_global_bh.csv.gz",
+    "sha256": "e017c8522dac70a51af3c138ae2177d17b7d0b7c2ae9e377f9b7ba75d5f57ca0",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n1000/metrics_global_bh.csv.gz",
+    "bytes": 5922908
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/lognormal-n1000/winner_taxonomy.csv.gz",
+    "sha256": "bd5ec729bc25aa612b822775bf4fbc9cc52ff44be9255b233d34be123d4476b7",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2723501
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/lognormal-n200/metrics_global_bh.csv.gz",
+    "sha256": "7218f616376809c8111cd4a97487ccfcc46690d2b3e78fddf0cea94487208fd0",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n200/metrics_global_bh.csv.gz",
+    "bytes": 6031190
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/lognormal-n200/winner_taxonomy.csv.gz",
+    "sha256": "e78448161922a344ec1fe33e80a1276aa2040a78f0bc8fbc06569287a647c503",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n200/winner_taxonomy.csv.gz",
+    "bytes": 2787272
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/lognormal-n3000/metrics_global_bh.csv.gz",
+    "sha256": "8d2183cea86466673d89de2ce7f5a87e43ac823b331d6472564f756dc7f94524",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n3000/metrics_global_bh.csv.gz",
+    "bytes": 5878122
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/lognormal-n3000/winner_taxonomy.csv.gz",
+    "sha256": "86d12af9c736f45df76f23f065be0c19913ef27985527d1561caeaf0c653bf42",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2697459
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/normal-n1000/metrics_global_bh.csv.gz",
+    "sha256": "714403176d789db71d18ee05af1046858fe8fccb18c3f1e69542faa918e935ce",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n1000/metrics_global_bh.csv.gz",
+    "bytes": 6300963
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/normal-n1000/winner_taxonomy.csv.gz",
+    "sha256": "b2d55a1bd873f72eb51d82b03a01e5516b382a9f15e023d96d1c5c848b5c3875",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2934500
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/normal-n200/metrics_global_bh.csv.gz",
+    "sha256": "56fcfa0f2ca1671be7a1dab59f97729fc8404af61c3f59d16fc81026688bd3dd",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n200/metrics_global_bh.csv.gz",
+    "bytes": 6291940
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/normal-n200/winner_taxonomy.csv.gz",
+    "sha256": "1695660cd0952ca1af031bdcb5a3019a46ad9111b0c1b389ceca0666ea51582e",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n200/winner_taxonomy.csv.gz",
+    "bytes": 2932045
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/normal-n3000/metrics_global_bh.csv.gz",
+    "sha256": "56fa4ac59774588f7bf1e227845fe94c5e5536e1fd5640208745e112045906c6",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n3000/metrics_global_bh.csv.gz",
+    "bytes": 6350563
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/normal-n3000/winner_taxonomy.csv.gz",
+    "sha256": "a7081b81bbd9baf1edc2a462b96730c60cdc6bf7f66a777f7994c2c7b5375e8e",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2930285
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/tier_summary.csv",
+    "sha256": "c154248a059d26dc1166dd660f5ea32fdd93c19a6f3f5ecbf7105cd3473cae64",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "tier_summary.csv",
+    "bytes": 1616
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/weibull-n1000/metrics_global_bh.csv.gz",
+    "sha256": "f49a83b10c3cc5d752dfb02211f043b898fc6d2d621d4720bcfba6ad86fe54e2",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n1000/metrics_global_bh.csv.gz",
+    "bytes": 6048644
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/weibull-n1000/winner_taxonomy.csv.gz",
+    "sha256": "ac143aa9d08723473d78b4a2a8100545b48ac2724cb3c4a1ca20927d4a59b73d",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n1000/winner_taxonomy.csv.gz",
+    "bytes": 2787296
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/weibull-n200/metrics_global_bh.csv.gz",
+    "sha256": "5aa6c81d12963da25c793165c4ee9386dff372d12ed9d6d7c3272896e68fe495",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n200/metrics_global_bh.csv.gz",
+    "bytes": 6321947
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/weibull-n200/winner_taxonomy.csv.gz",
+    "sha256": "242626189db22ee372e6346e7c3be484aa3ba2f26acbb84684481c90f5385b14",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n200/winner_taxonomy.csv.gz",
+    "bytes": 2976063
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/weibull-n3000/metrics_global_bh.csv.gz",
+    "sha256": "86b7beb2df348ebb38657373241219a0f979820033a8d6a3d7811b08e1c2361c",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n3000/metrics_global_bh.csv.gz",
+    "bytes": 6027775
+  },
+  {
+    "path": "planning/recovered_stress/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487/weibull-n3000/winner_taxonomy.csv.gz",
+    "sha256": "e7e2681d328554308499eed2a855c5c5622ff23324832a1fd9682e8b7433e998",
+    "archive": "data-archive/stress/actions/actions-13458398780_stress-v2-resumed-confirm-720W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n3000/winner_taxonomy.csv.gz",
+    "bytes": 2766313
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exgaussian-n1000/metrics_global_bh.csv.gz",
+    "sha256": "10e18c73b016651266e60c32cecc14c7ce400fb2fdd7dcc1cb52bb010d7b0401",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n1000/metrics_global_bh.csv.gz",
+    "bytes": 12199237
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exgaussian-n200/metrics_global_bh.csv.gz",
+    "sha256": "2553700d5de8ca2720e86d8088acc97e3a631a23bd8fce3a1498d39dea59fb86",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n200/metrics_global_bh.csv.gz",
+    "bytes": 12441120
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exgaussian-n1000/winner_taxonomy.csv.gz",
+    "sha256": "2e1c43c291c93dcc7b3d7a50675baad030b91da987bf7c94bc7ea79a2ae02673",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n1000/winner_taxonomy.csv.gz",
+    "bytes": 5634695
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exgaussian-n200/winner_taxonomy.csv.gz",
+    "sha256": "26deda7b86966fb922d6f61b300dda1ac3500178dbc384d4b9a65aa30aecb9e6",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n200/winner_taxonomy.csv.gz",
+    "bytes": 5799143
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exgaussian-n3000/metrics_global_bh.csv.gz",
+    "sha256": "854bbf0f2f1dd6f02649eb44e7fc45cf3b427581f17d4c47811d5dc2deb8327c",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n3000/metrics_global_bh.csv.gz",
+    "bytes": 12094770
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exgaussian-n3000/winner_taxonomy.csv.gz",
+    "sha256": "5a8088dd76064b1563f27107f75cf4f25fa70a14a674b29083dcfe2123244320",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exgaussian-n3000/winner_taxonomy.csv.gz",
+    "bytes": 5595366
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exwald-n1000/metrics_global_bh.csv.gz",
+    "sha256": "0e1d69cc7213ab3005ca22c43b3ac3efa4de0b746c071c18707df7136a8cd20d",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n1000/metrics_global_bh.csv.gz",
+    "bytes": 11745028
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exwald-n1000/winner_taxonomy.csv.gz",
+    "sha256": "ffde6373efba8132fe46aad7dd455f343d9235e052c625c672ac8f075a4d4d20",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n1000/winner_taxonomy.csv.gz",
+    "bytes": 5513258
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exwald-n200/metrics_global_bh.csv.gz",
+    "sha256": "2f444e151e96cf6d747f09f5b4f11652489e615e5e4a678251a3f78651c3b13f",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n200/metrics_global_bh.csv.gz",
+    "bytes": 11971900
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exwald-n200/winner_taxonomy.csv.gz",
+    "sha256": "e583e63a2c504e6fd6b2dc5452a7611466495edff6ac16e764504a29b176768a",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n200/winner_taxonomy.csv.gz",
+    "bytes": 5594436
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exwald-n3000/metrics_global_bh.csv.gz",
+    "sha256": "f5ef1c4214f73257d19ca2779bb0d880958995399bbd23aa5b38fe004f2959e1",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n3000/metrics_global_bh.csv.gz",
+    "bytes": 11737447
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/exwald-n3000/winner_taxonomy.csv.gz",
+    "sha256": "63df4e53915def12cd06f5233e10c6f3191316385310bc7fbdb09dcf957662db",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "exwald-n3000/winner_taxonomy.csv.gz",
+    "bytes": 5433521
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/invgauss-n1000/metrics_global_bh.csv.gz",
+    "sha256": "4caa047e2074b4def6980eb485cc5196d9836ab6cb6d85791ecec42e4b1b256b",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n1000/metrics_global_bh.csv.gz",
+    "bytes": 11918007
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/invgauss-n1000/winner_taxonomy.csv.gz",
+    "sha256": "4bff49875e0536ffec3bfb672a58cdd61ca373a61be20437c5281258b3d50b3c",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n1000/winner_taxonomy.csv.gz",
+    "bytes": 5488656
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/invgauss-n200/metrics_global_bh.csv.gz",
+    "sha256": "0c6a83c7994fcda67a566dcf19ec586672b860ecc9e38630b8245f7ecd1c7fea",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n200/metrics_global_bh.csv.gz",
+    "bytes": 12087057
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/invgauss-n200/winner_taxonomy.csv.gz",
+    "sha256": "43d7ad35d16fed63691a091c963887650ee69b1a82528ab4deacefd30d54f2df",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n200/winner_taxonomy.csv.gz",
+    "bytes": 5586942
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/invgauss-n3000/winner_taxonomy.csv.gz",
+    "sha256": "6876bb3b85f6fab9260af24f319d8daecb22149ab41ac1aea94ea8cbf0b62fdc",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n3000/winner_taxonomy.csv.gz",
+    "bytes": 5407595
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/invgauss-n3000/metrics_global_bh.csv.gz",
+    "sha256": "3b8091cd2e694447a85c2378d16fde0584db7c023595b34213b13df84fcaf06d",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "invgauss-n3000/metrics_global_bh.csv.gz",
+    "bytes": 11704954
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/lognormal-n1000/metrics_global_bh.csv.gz",
+    "sha256": "c20f34206b17121062ee98684257229b95682c5a1145675bd543a94b316195dc",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n1000/metrics_global_bh.csv.gz",
+    "bytes": 11850545
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/lognormal-n1000/winner_taxonomy.csv.gz",
+    "sha256": "28ad83985cdc3b2c2649c50bdcea2b5645b742e9031507274a7e2fb6fa445a4a",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n1000/winner_taxonomy.csv.gz",
+    "bytes": 5431775
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/lognormal-n200/metrics_global_bh.csv.gz",
+    "sha256": "4dc75c94ddc325e603e3cf8d358bc97413d268af48e72475829ab0ecad476378",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n200/metrics_global_bh.csv.gz",
+    "bytes": 12049165
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/lognormal-n200/winner_taxonomy.csv.gz",
+    "sha256": "30e2fe09b5289bdda52e6caffcf80a7353348fd97d131d682313a1715b9767d6",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n200/winner_taxonomy.csv.gz",
+    "bytes": 5557719
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/lognormal-n3000/metrics_global_bh.csv.gz",
+    "sha256": "eaffbefe37194ce814a973648a3e26596be65b53de45c16e59859780a27edf36",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n3000/metrics_global_bh.csv.gz",
+    "bytes": 11778710
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/lognormal-n3000/winner_taxonomy.csv.gz",
+    "sha256": "b58469437c3cc97583fcbcb18f674e566fb8bc723860b6cb878869ed8bb51201",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "lognormal-n3000/winner_taxonomy.csv.gz",
+    "bytes": 5388284
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/normal-n1000/metrics_global_bh.csv.gz",
+    "sha256": "066d81a6ebed3b413778606f496592bce482227997c69b1c1a9e8668269a93ce",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n1000/metrics_global_bh.csv.gz",
+    "bytes": 12592678
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/normal-n1000/winner_taxonomy.csv.gz",
+    "sha256": "3c49ade9cd489f48d96ef04fee1e1fd900db09cc71e2d657699f4771b5cef958",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n1000/winner_taxonomy.csv.gz",
+    "bytes": 5859644
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/normal-n200/metrics_global_bh.csv.gz",
+    "sha256": "42a404db20ccccc0331f45b884ca56a02ad9602e55321ab696bb832ebdbb5247",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n200/metrics_global_bh.csv.gz",
+    "bytes": 12566057
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/normal-n200/winner_taxonomy.csv.gz",
+    "sha256": "e764ea379feba136e133b804d22ac34fa9e8c70cfc71e312717cbc501d6a8645",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n200/winner_taxonomy.csv.gz",
+    "bytes": 5851268
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/normal-n3000/metrics_global_bh.csv.gz",
+    "sha256": "4403b9a4c1cb92de958f835f9ad6aa89e666ab73aeb08d96f78402b2f3717953",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n3000/metrics_global_bh.csv.gz",
+    "bytes": 12651948
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/normal-n3000/winner_taxonomy.csv.gz",
+    "sha256": "6a5f76e98999cbb32cd39755500d82ecc81291c7813f4efce87bacbf45440ef1",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "normal-n3000/winner_taxonomy.csv.gz",
+    "bytes": 5843152
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/tier_summary.csv",
+    "sha256": "44525b761df70c3805bf2e262fdafb98cf1776d15c9f9147466fb67d7d132c41",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "tier_summary.csv",
+    "bytes": 1620
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/weibull-n1000/metrics_global_bh.csv.gz",
+    "sha256": "4cf512867d04d04b6d899a6338be3f1105b7c293cf943d3c05491d64d07caf18",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n1000/metrics_global_bh.csv.gz",
+    "bytes": 12079463
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/weibull-n1000/winner_taxonomy.csv.gz",
+    "sha256": "28659524a2a51f238c98576b7c68e3b5da5a73b051f51caf363f9f2398dbcb96",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n1000/winner_taxonomy.csv.gz",
+    "bytes": 5556527
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/weibull-n200/metrics_global_bh.csv.gz",
+    "sha256": "ae2e117dc21643a390d278b112d465b0c4b0a29a67b119d5fa32e60fdfecfef9",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n200/metrics_global_bh.csv.gz",
+    "bytes": 12616644
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/weibull-n200/winner_taxonomy.csv.gz",
+    "sha256": "6cfd1d57c5f80e7e1d10ad112f72436d7a601952664a9b8235b7f9ccbf9e3eac",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n200/winner_taxonomy.csv.gz",
+    "bytes": 5929455
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/weibull-n3000/metrics_global_bh.csv.gz",
+    "sha256": "de56eaf20bc1721cf9b777b53d393aa0e63334aa52cbd94e9e15ead569d7941b",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n3000/metrics_global_bh.csv.gz",
+    "bytes": 12046422
+  },
+  {
+    "path": "planning/recovered_stress/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487/weibull-n3000/winner_taxonomy.csv.gz",
+    "sha256": "7a7d47da9441dc634d8a1216fe33d4c9cdcd2f7582f2a1fecd79ec3fce56a835",
+    "archive": "data-archive/stress/actions/actions-13463879418_stress-v2-resumed-adapted-1440W-global-run42092352487.zip/manifest.json",
+    "member": "weibull-n3000/winner_taxonomy.csv.gz",
+    "bytes": 5520401
+  }
+]

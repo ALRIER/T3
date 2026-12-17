@@ -1,0 +1,2 @@
+"stage","unit","inference_scope","bh_panel_id","own_benchmark_policy","primary_bh_family","alpha","ci_method","code_revision","workflow_run_id"
+"stress","independent_unit","independent_evaluation_seed","stress_primary_tournament_panel","best_classical_per_target_scenario_frozen_from_independent_data_plus_mean","candidate x own benchmark/mean x metric x scenario/transfer strata",0.05,"paired_evaluation_unit_t_interval","be59c03de1ebbdf1adc9c338cc280b4637534938","41502648179"
