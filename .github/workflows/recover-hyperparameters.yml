@@ -53,11 +53,12 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: frozen-hyperparameter-records
-          path: planning/recovered_stress
+          path: planning/recovered_hyperparameters
+          if-no-files-found: error
       - name: Publish recovered tables to working branch
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add planning/recovered_stress
+          git add planning/recovered_hyperparameters
           git commit -m "Recover original frozen hyperparameter records"
-          git push origin HEAD:migration/stage-2-1
+          git push origin HEAD:refs/heads/recovered-hyperparameters
