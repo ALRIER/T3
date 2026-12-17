@@ -39,7 +39,7 @@ jobs:
                       print(name,i.file_size)
                       if i.filename.lower().endswith('.zip') and i.file_size<=250000000 and depth<2:
                           with zipfile.ZipFile(io.BytesIO(z.read(i))) as nested:extract(nested,name+'/',depth+1)
-                      if i.filename.lower().endswith(('.csv','.tsv','.rds')) and i.file_size<=40000000:
+                      if i.filename.lower().endswith(('.csv','.tsv','.rds','.csv.gz','.tsv.gz')) and i.file_size<=40000000:
                           b=z.read(i);target=out/p.parent.name.replace('.zip','')/name
                           if not target.resolve().is_relative_to(out.resolve()):raise ValueError(name)
                           target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b)
@@ -54,10 +54,11 @@ jobs:
         with:
           name: stress-scientific-results
           path: planning/recovered_stress
+          if-no-files-found: error
       - name: Publish recovered tables to working branch
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add planning/recovered_stress
+          find planning/recovered_stress -type f ! -name '*.gz' -print0 | xargs -0 git add --
           git commit -m "Recover original Stress scientific tables"
-          git push origin HEAD:migration/stage-2-1
+          git push origin HEAD:refs/heads/recovered-stress
