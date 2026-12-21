@@ -1,4 +1,4 @@
-name: Recover frozen hyperparameter records
+name: Publish recovered hyperparameter records
 on:
   push:
     branches: [migration/stage-2-1]
@@ -6,59 +6,39 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 jobs:
-  recover:
+  publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: migration/stage-2-1
+          sparse-checkout: planning
           lfs: false
-          sparse-checkout: |
-            planning
-            scripts/archive
-            data-archive/discovery
-      - name: Restore and extract scientific tables
-        shell: bash
-        run: |
-          python3 - <<'PY'
-          import csv,json,pathlib,subprocess,sys,zipfile,re,hashlib,io
-          P=pathlib.Path
-          out=P('planning/recovered_hyperparameters');out.mkdir(exist_ok=True)
-          receipts=[]
-          for row in csv.DictReader(open('planning/archive_index.csv')):
-              p=P(row['manifest_path'])
-              if not re.search(r'frozen-discovery-hpo-registry-run43102984348|post-rw-frozen-hpo-fragment-.*run43102984348',str(p)):continue
-              m=json.loads(p.read_text())
-              subprocess.run(['git','lfs','pull','--include',str(p.parent)+'/**','--exclude',''],check=True)
-              zpath=P('/tmp/hyperparameter-recovery.zip')
-              subprocess.run([sys.executable,'scripts/archive/restore_archive.py',str(p.parent),'--output',str(zpath)],check=True)
-              def extract(z, prefix='',depth=0):
-                  for i in z.infolist():
-                      if i.is_dir():continue
-                      name=prefix+i.filename
-                      print(name,i.file_size)
-                      if i.filename.lower().endswith('.zip') and i.file_size<=250000000 and depth<2:
-                          with zipfile.ZipFile(io.BytesIO(z.read(i))) as nested:extract(nested,name+'/',depth+1)
-                      if i.filename.lower().endswith(('.csv','.tsv','.rds','.json')) and i.file_size<=40000000:
-                          b=z.read(i);target=out/p.parent.name.replace('.zip','')/name
-                          if not target.resolve().is_relative_to(out.resolve()):raise ValueError(name)
-                          target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b)
-                          receipts.append(dict(path=str(target),sha256=hashlib.sha256(b).hexdigest(),archive=str(p),member=name,bytes=len(b)))
-              with zipfile.ZipFile(zpath) as z:extract(z)
-              zpath.unlink()
-              for part in m['parts']:(p.parent/part['name']).unlink(missing_ok=True)
-          (out/'receipt.json').write_text(json.dumps(receipts,indent=2))
-          if not receipts:raise RuntimeError('No scientific tables extracted')
-          PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
+          github-token: ${{ github.token }}
+          run-id: 50165483663
           name: frozen-hyperparameter-records
           path: planning/recovered_hyperparameters
-          if-no-files-found: error
-      - name: Publish recovered tables to working branch
+      - name: Validate and publish recovered records
         run: |
+          python3 - <<'PY'
+          import pathlib,json,hashlib,csv
+          root=pathlib.Path('planning/recovered_hyperparameters')
+          receipts=json.loads((root/'receipt.json').read_text())
+          assert len(receipts)==5
+          for r in receipts:
+              p=pathlib.Path(r['path'])
+              assert p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest()==r['sha256']
+          p=next(root.rglob('frozen_discovery_hpo_registry.csv'))
+          rows=list(csv.DictReader(p.open()))
+          assert len(rows)==720
+          assert len({(r['family'],r['sample_n'],r['training_seed'],r['engine']) for r in rows})==720
+          PY
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add planning/recovered_hyperparameters
-          git commit -m "Recover original frozen hyperparameter records"
-          git push origin HEAD:refs/heads/recovered-hyperparameters
+          git commit -m "Publish verified frozen hyperparameter records" || git diff --cached --quiet
+          git push origin HEAD:refs/heads/migration/stage-2-1
