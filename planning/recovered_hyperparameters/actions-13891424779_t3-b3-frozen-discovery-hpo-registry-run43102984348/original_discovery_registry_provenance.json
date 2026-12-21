@@ -1,0 +1,23 @@
+{
+  "source_run": 41487091262,
+  "source_sha256": "3616a578726008eca1f0b2da9b9a1f89f151c874da7529bcf5a6be068d686860",
+  "original_training_only_fitted_units": 720,
+  "discovery_training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sample_sizes": [
+    200,
+    1000,
+    3000
+  ],
+  "trained_on_realworld": false
+}
