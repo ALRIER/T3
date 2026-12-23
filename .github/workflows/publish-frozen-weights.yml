@@ -1,0 +1,69 @@
+name: Publish verified frozen estimator weights
+on:
+  push:
+    branches: [migration/stage-2-1]
+    paths: ['.github/workflows/publish-frozen-weights.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: migration/stage-2-1
+          fetch-depth: 0
+          lfs: false
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 50904440696
+          pattern: frozen-weights-*
+          merge-multiple: true
+          path: /tmp/weights
+      - name: Verify all recovered candidates
+        run: |
+          python3 - <<'PY'
+          import csv,pathlib,math,hashlib
+          P=pathlib.Path
+          reg=next(P('planning/recovered_hyperparameters').rglob('frozen_discovery_hpo_registry.csv'))
+          keys=('family','sample_n','training_seed','engine')
+          def key(r):return tuple(r[k] for k in keys)
+          with reg.open(newline='') as f:expected={key(r):r for r in csv.DictReader(f)}
+          assert len(expected)==720
+          out=P('planning/recovered_frozen_weights')
+          out.mkdir(parents=True,exist_ok=True)
+          seen=set()
+          for family in ('normal','lognormal','weibull','invgauss','exgaussian','exwald'):
+              p=P('/tmp/weights')/(family+'.csv')
+              with p.open(newline='') as f:rows=list(csv.DictReader(f))
+              assert len(rows)==120
+              for r in rows:
+                  k=key(r)
+                  assert k not in seen and k in expected and r['family']==family
+                  assert all(r[x]==v for x,v in expected[k].items()),k
+                  w=[float(r[f'w{i:02}']) for i in range(1,27)]
+                  assert all(math.isfinite(x) and x>=-1e-10 for x in w) and abs(sum(w)-1)<=1e-8
+                  seen.add(k)
+              (out/p.name).write_bytes(p.read_bytes())
+          assert seen==set(expected)
+          (out/'SHA256SUMS').write_text(''.join(hashlib.sha256(p.read_bytes()).hexdigest()+'  '+p.name+'\n' for p in sorted(out.glob('*.csv'))))
+          print('Verified 720 frozen candidate identities and 18720 weight values')
+          PY
+      - name: Publish recovered scientific weights
+        run: |
+          set -euo pipefail
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add planning/recovered_frozen_weights
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish verified frozen estimator weight exports"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin migration/stage-2-1
+            git rebase origin/migration/stage-2-1
+            if git push origin HEAD:refs/heads/migration/stage-2-1; then exit 0; fi
+            sleep 5
+          done
+          exit 1
