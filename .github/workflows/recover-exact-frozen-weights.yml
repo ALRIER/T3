@@ -1,0 +1,88 @@
+name: Recover exact binary frozen weights
+on:
+  push:
+    branches: [migration/stage-2-1]
+    paths: ['.github/workflows/recover-exact-frozen-weights.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        family: [normal, lognormal, weibull, invgauss, exgaussian, exwald]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          sparse-checkout: |
+            planning
+            scripts/archive
+            data-archive/discovery
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.3.3'
+      - name: Restore original Discovery records
+        env:
+          FAMILY: ${{ matrix.family }}
+        run: |
+          mkdir -p /tmp/discovery output
+          python3 - <<'PY'
+          import csv,pathlib,re,subprocess,sys,zipfile,hashlib,os,json
+          P=pathlib.Path
+          family=os.environ['FAMILY']
+          registry=next(P('planning/recovered_hyperparameters').rglob('frozen_discovery_hpo_registry.csv'))
+          expected={r['original_discovery_rds_sha256'] for r in csv.DictReader(registry.open()) if r['family']==family}
+          found=set()
+          for row in csv.DictReader(open('planning/archive_index.csv')):
+              p=P(row['manifest_path'])
+              if not re.search(r't3-b3-discovery-'+family+r'-s[0-9]+-n[0-9]+-run',str(p)):continue
+              if found==expected:break
+              subprocess.run(['git','lfs','pull','--include',str(p.parent)+'/**','--exclude',''],check=True)
+              z=P('/tmp/discovery.zip')
+              subprocess.run([sys.executable,'scripts/archive/restore_archive.py',str(p.parent),'--output',str(z)],check=True)
+              with zipfile.ZipFile(z) as a:
+                  for i in a.infolist():
+                      if not i.filename.endswith('/discovery.rds') and i.filename!='discovery.rds':continue
+                      b=a.read(i);h=hashlib.sha256(b).hexdigest()
+                      if h in expected:
+                          (P('/tmp/discovery')/(h+'.rds')).write_bytes(b);found.add(h)
+              z.unlink()
+              for part in json.loads(p.read_text())['parts']:(p.parent/part['name']).unlink(missing_ok=True)
+          assert found==expected, (family,len(found),len(expected))
+          PY
+      - name: Export and verify frozen weights
+        env:
+          FAMILY: ${{ matrix.family }}
+        run: |
+          Rscript - <<'RS'
+          options(digits=17)
+          p<-list.files('planning/recovered_hyperparameters',pattern='^frozen_discovery_hpo_registry.csv$',recursive=TRUE,full.names=TRUE)
+          reg<-read.csv(p);reg<-reg[reg$family==Sys.getenv('FAMILY'),]
+          stopifnot(nrow(reg)==120)
+          sha<-function(x){f<-tempfile();writeBin(serialize(x,NULL,version=3),f);h<-strsplit(system2('sha256sum',f,stdout=TRUE),' ')[[1]][1];unlink(f);h}
+          out<-lapply(seq_len(nrow(reg)),function(i){
+            r<-reg[i,];v<-readRDS(file.path('/tmp/discovery',paste0(r$original_discovery_rds_sha256,'.rds')))
+            m<-Filter(function(z)identical(z$id,r$engine)&&!is.null(z$weights),v$models)
+            stopifnot(length(m)==1)
+            w<-as.numeric(m[[1]]$weights)
+            stopifnot(length(w)==26,all(is.finite(w)),all(w>=-1e-10),abs(sum(w)-1)<=1e-8,sha(w)==r$frozen_weight_sha256,sha(v$budget_registry)==r$tuning_signature)
+            data.frame(r,as.list(setNames(w,sprintf('w%02d',1:26))))
+          })
+          tab<-do.call(rbind,out)
+          cols<-sprintf('w%02d',1:26)
+          for (k in cols) tab[[k]]<-sprintf('%.17g',tab[[k]])
+          target<-file.path('output',paste0(Sys.getenv('FAMILY'),'.csv'))
+          write.csv(tab,target,row.names=FALSE)
+          check<-read.csv(target,colClasses='character')
+          stopifnot(all(vapply(seq_len(nrow(check)),function(i)sha(as.numeric(check[i,cols])),character(1))==check$frozen_weight_sha256))
+          saveRDS(lapply(seq_len(nrow(check)),function(i)as.numeric(check[i,cols])),file.path('output',paste0(Sys.getenv('FAMILY'),'.rds')),version=3)
+          cat('Exact round-trip hashes verified:',nrow(check),'\n')
+          RS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-frozen-weights-${{ matrix.family }}
+          path: output
+          if-no-files-found: error
