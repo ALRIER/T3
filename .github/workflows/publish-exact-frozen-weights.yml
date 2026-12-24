@@ -1,0 +1,70 @@
+name: Publish exact frozen vectors
+on:
+  push:
+    branches: [migration/stage-2-1]
+    paths: ['.github/workflows/publish-exact-frozen-weights.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: migration/stage-2-1
+          fetch-depth: 0
+          lfs: false
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 51447744537
+          pattern: exact-frozen-weights-*
+          merge-multiple: true
+          path: /tmp/weights
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.3.3'
+      - name: Verify exact binary representations
+        run: |
+          mkdir -p planning/recovered_exact_weights
+          Rscript --vanilla - <<'RS'
+          sha<-function(x){f<-tempfile();writeBin(serialize(x,NULL,version=3),f);h<-strsplit(system2('sha256sum',f,stdout=TRUE),' ')[[1]][1];unlink(f);h}
+          reg<-read.csv(list.files('planning/recovered_hyperparameters',pattern='^frozen_discovery_hpo_registry.csv$',recursive=TRUE,full.names=TRUE),colClasses='character')
+          cols<-sprintf('w%02d',1:26)
+          key<-function(z)do.call(paste,c(z[c('family','sample_n','training_seed','engine')],sep='|'))
+          seen<-character()
+          for(f in c('normal','lognormal','weibull','invgauss','exgaussian','exwald')){
+            p<-file.path('/tmp/weights',paste0(f,'.csv'))
+            q<-file.path('/tmp/weights',paste0(f,'.rds'))
+            t<-read.csv(p,colClasses='character')
+            r<-readRDS(q)
+            m<-match(key(t),key(reg))
+            stopifnot(nrow(t)==120,length(r)==120,!anyNA(m),!anyDuplicated(m),all(t$family==f),all(t$frozen_weight_sha256==reg$frozen_weight_sha256[m]))
+            for(i in seq_len(nrow(t))){
+              w<-as.numeric(t[i,cols])
+              stopifnot(identical(w,r[[i]]),sha(w)==t$frozen_weight_sha256[i])
+            }
+            seen<-c(seen,key(t))
+            stopifnot(file.copy(c(p,q),'planning/recovered_exact_weights',overwrite=TRUE))
+          }
+          stopifnot(length(seen)==720,!anyDuplicated(seen),setequal(seen,key(reg)))
+          cat('Verified all 720 original binary hashes\n')
+          RS
+          cd planning/recovered_exact_weights
+          sha256sum *.csv *.rds > SHA256SUMS
+      - name: Publish verified exports
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add planning/recovered_exact_weights
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Preserve exact original frozen vectors"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin migration/stage-2-1
+            git rebase origin/migration/stage-2-1
+            if git push origin HEAD:refs/heads/migration/stage-2-1; then exit 0; fi
+            sleep 5
+          done
+          exit 1
